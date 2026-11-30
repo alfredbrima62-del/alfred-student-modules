@@ -1,0 +1,17 @@
+{
+  "name": "CHC Public Health Modules",
+  "short_name": "PH Modules",
+  "description": "Covenant Hope College HND Public Health Module Notes (Student ID: 0160)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
