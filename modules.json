@@ -1,303 +1,1477 @@
 [
   {
     "id": "PAGE-1",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 1",
-    "title": "Introduction to Reproductive Health — Page 1",
+    "title": "INTRODUCTION TO REPRODUCTIVE HEALTH — PAGE 1",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Definition of reproductive health, WHO scope, core areas covered, and goals (Safe Motherhood, Reduce Maternal & Infant Mortality, Prevent STIs).",
     "notes": [
-      "Introduction to Reproductive Health",
-      "1. Definition of Reproductive Health: Reproductive health is a state of complete physical, mental, emotional, and social well-being in all matters relating to the reproductive system and its functions and processes. It does not merely mean the absence of disease or infirmity.",
-      "According to the World Health Organization, reproductive health includes the ability of individuals to: Have a safe and satisfying sexual life; Reproduce safely; Decide freely if, when, and how often to have children; Access appropriate healthcare services related to reproduction.",
-      "Reproductive health covers: Maternal health; Family planning; Prevention and treatment of sexually transmitted infections (STIs); Sexual education; Safe pregnancy and childbirth; Adolescent reproductive health.",
-      "2. Goals and Importance of Reproductive Health — Goals of Reproductive Health:",
-      "a. Promote Safe Motherhood: To ensure women experience safe pregnancy, childbirth, and postnatal care.",
-      "b. Reduce Maternal and Infant Mortality: To decrease deaths among mothers and babies through quality healthcare services.",
-      "c. Prevent Sexually Transmitted Infections (continued on Page 2)."
+      "**INTRODUCTION TO REPRODUCTIVE HEALTH**",
+      "**1. DEFINITION OF REPRODUCTIVE HEALTH: Reproductive health is a state of complete physical, mental, emotional, and social well-being in all matters relating to the reproductive system and its functions and processes. It does not merely mean the absence of disease or infirmity.**",
+      "**ACCORDING TO THE WORLD HEALTH ORGANIZATION, REPRODUCTIVE HEALTH INCLUDES THE ABILITY OF INDIVIDUALS TO: Have a safe and satisfying sexual life; Reproduce safely; Decide freely if, when, and how often to have children; Access appropriate healthcare services related to reproduction.**",
+      "**REPRODUCTIVE HEALTH COVERS: Maternal health; Family planning; Prevention and treatment of sexually transmitted infections (STIs); Sexual education; Safe pregnancy and childbirth; Adolescent reproductive health.**",
+      "**2. GOALS AND IMPORTANCE OF REPRODUCTIVE HEALTH — GOALS OF REPRODUCTIVE HEALTH:**",
+      "**A. PROMOTE SAFE MOTHERHOOD: To ensure women experience safe pregnancy, childbirth, and postnatal care.**",
+      "**B. REDUCE MATERNAL AND INFANT MORTALITY: To decrease deaths among mothers and babies through quality healthcare services.**",
+      "**C. PREVENT SEXUALLY TRANSMITTED INFECTIONS (continued on Page 2).**"
     ]
   },
   {
     "id": "PAGE-2",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 2",
-    "title": "Introduction to Reproductive Health — Page 2",
+    "title": "INTRODUCTION TO REPRODUCTIVE HEALTH — PAGE 2",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Continuation of goals, importance of reproductive health, and start of components of reproductive health.",
     "notes": [
-      "2.c. Prevent Sexually Transmitted Infections (continued): To reduce the spread of infections such as HIV/AIDS, gonorrhea, and syphilis.",
-      "d. Encourage Responsible Sexual Behavior: To educate individuals about healthy sexual practices and responsible decision-making.",
-      "e. Provide Access to Family Planning: To help individuals and couples choose the number and spacing of children.",
-      "f. Protect Reproductive Rights: To ensure individuals can make informed reproductive choices without discrimination or coercion.",
-      "Importance of Reproductive Health:",
-      "a. Improves Quality of Life: Good reproductive health supports physical, emotional, and social well-being.",
-      "b. Prevents Diseases and Infections: Early education and healthcare reduce reproductive illnesses and complications.",
-      "c. Promotes Healthy Families: Healthy parents are more likely to raise healthy children.",
-      "d. Supports National Development: Healthy populations contribute positively to economic and social development.",
-      "e. Reduces Poverty: Family planning and reproductive education help families manage resources effectively.",
-      "f. Protects Women and Children: Proper healthcare reduces pregnancy complications and child mortality.",
-      "3. Components of Reproductive Health (continued on Page 3)."
+      "**2.C. PREVENT SEXUALLY TRANSMITTED INFECTIONS (CONTINUED): To reduce the spread of infections such as HIV/AIDS, gonorrhea, and syphilis.**",
+      "**D. ENCOURAGE RESPONSIBLE SEXUAL BEHAVIOR: To educate individuals about healthy sexual practices and responsible decision-making.**",
+      "**E. PROVIDE ACCESS TO FAMILY PLANNING: To help individuals and couples choose the number and spacing of children.**",
+      "**F. PROTECT REPRODUCTIVE RIGHTS: To ensure individuals can make informed reproductive choices without discrimination or coercion.**",
+      "**IMPORTANCE OF REPRODUCTIVE HEALTH:**",
+      "**A. IMPROVES QUALITY OF LIFE: Good reproductive health supports physical, emotional, and social well-being.**",
+      "**B. PREVENTS DISEASES AND INFECTIONS: Early education and healthcare reduce reproductive illnesses and complications.**",
+      "**C. PROMOTES HEALTHY FAMILIES: Healthy parents are more likely to raise healthy children.**",
+      "**D. SUPPORTS NATIONAL DEVELOPMENT: Healthy populations contribute positively to economic and social development.**",
+      "**E. REDUCES POVERTY: Family planning and reproductive education help families manage resources effectively.**",
+      "**F. PROTECTS WOMEN AND CHILDREN: Proper healthcare reduces pregnancy complications and child mortality.**",
+      "**3. COMPONENTS OF REPRODUCTIVE HEALTH (continued on Page 3).**"
     ]
   },
   {
     "id": "PAGE-3",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 3",
-    "title": "Introduction to Reproductive Health — Page 3",
+    "title": "INTRODUCTION TO REPRODUCTIVE HEALTH — PAGE 3",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Components of reproductive health (a–i) and start of reproductive health challenges in Africa and globally.",
     "notes": [
-      "3. Components of Reproductive Health:",
-      "a. Family Planning: Methods and counseling that help individuals decide the timing and number of children.",
-      "b. Maternal Health: Healthcare provided before, during, and after pregnancy.",
-      "c. Child Health: Care that promotes healthy growth and development of children.",
-      "d. Prevention and Treatment of STIs: Education, testing, counseling, and treatment of sexually transmitted infections.",
-      "e. Adolescent Reproductive Health: Guidance and services addressing the reproductive needs of young people.",
-      "f. Sexual Health Education: Teaching responsible sexual behavior and reproductive knowledge.",
-      "g. Infertility Services: Diagnosis and management of infertility problems.",
-      "h. Gender-Based Violence Prevention: Addressing sexual abuse, domestic violence, and harmful practices.",
-      "i. Safe Pregnancy and Delivery Services: Ensuring access to skilled birth attendants and emergency care.",
-      "4. Reproductive Health Challenges in Africa and Globally (continued on Page 4)."
+      "**3. COMPONENTS OF REPRODUCTIVE HEALTH:**",
+      "**A. FAMILY PLANNING: Methods and counseling that help individuals decide the timing and number of children.**",
+      "**B. MATERNAL HEALTH: Healthcare provided before, during, and after pregnancy.**",
+      "**C. CHILD HEALTH: Care that promotes healthy growth and development of children.**",
+      "**D. PREVENTION AND TREATMENT OF STIS: Education, testing, counseling, and treatment of sexually transmitted infections.**",
+      "**E. ADOLESCENT REPRODUCTIVE HEALTH: Guidance and services addressing the reproductive needs of young people.**",
+      "**F. SEXUAL HEALTH EDUCATION: Teaching responsible sexual behavior and reproductive knowledge.**",
+      "**G. INFERTILITY SERVICES: Diagnosis and management of infertility problems.**",
+      "**H. GENDER-BASED VIOLENCE PREVENTION: Addressing sexual abuse, domestic violence, and harmful practices.**",
+      "**I. SAFE PREGNANCY AND DELIVERY SERVICES: Ensuring access to skilled birth attendants and emergency care.**",
+      "**4. REPRODUCTIVE HEALTH CHALLENGES IN AFRICA AND GLOBALLY (continued on Page 4).**"
     ]
   },
   {
     "id": "PAGE-4",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 4",
-    "title": "Introduction to Reproductive Health — Page 4",
+    "title": "INTRODUCTION TO REPRODUCTIVE HEALTH — PAGE 4",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Reproductive health challenges in Africa and globally (a–j).",
     "notes": [
-      "4. Reproductive Health Challenges in Africa and Globally:",
-      "a. High Maternal Mortality: Many women die from pregnancy and childbirth complications, especially in developing countries.",
-      "b. Limited Access to Healthcare: Rural communities often lack hospitals, clinics, medicines, and trained personnel.",
-      "c. Teenage Pregnancy: Early pregnancy affects education, health, and economic opportunities for young girls.",
-      "d. Spread of HIV/AIDS and STIs: Many communities continue to experience high infection rates.",
-      "e. Poverty: Financial hardship limits access to healthcare and reproductive services.",
-      "f. Harmful Traditional Practices: Practices such as female genital mutilation (FGM) and child marriage negatively affect reproductive health.",
-      "g. Gender Inequality: Women and girls may lack decision-making power regarding their reproductive lives.",
-      "h. Lack of Reproductive Health Education: Insufficient knowledge leads to unsafe sexual practices and misinformation.",
-      "i. Unsafe Abortions: Unsafe abortion practices contribute to maternal illness and death.",
-      "j. Cultural and Religious Barriers: Some beliefs discourage family planning and reproductive health discussions."
+      "**4. REPRODUCTIVE HEALTH CHALLENGES IN AFRICA AND GLOBALLY:**",
+      "**A. HIGH MATERNAL MORTALITY: Many women die from pregnancy and childbirth complications, especially in developing countries.**",
+      "**B. LIMITED ACCESS TO HEALTHCARE: Rural communities often lack hospitals, clinics, medicines, and trained personnel.**",
+      "**C. TEENAGE PREGNANCY: Early pregnancy affects education, health, and economic opportunities for young girls.**",
+      "**D. SPREAD OF HIV/AIDS AND STIS: Many communities continue to experience high infection rates.**",
+      "**E. POVERTY: Financial hardship limits access to healthcare and reproductive services.**",
+      "**F. HARMFUL TRADITIONAL PRACTICES: Practices such as female genital mutilation (FGM) and child marriage negatively affect reproductive health.**",
+      "**G. GENDER INEQUALITY: Women and girls may lack decision-making power regarding their reproductive lives.**",
+      "**H. LACK OF REPRODUCTIVE HEALTH EDUCATION: Insufficient knowledge leads to unsafe sexual practices and misinformation.**",
+      "**I. UNSAFE ABORTIONS: Unsafe abortion practices contribute to maternal illness and death.**",
+      "**J. CULTURAL AND RELIGIOUS BARRIERS: Some beliefs discourage family planning and reproductive health discussions.**"
     ]
   },
   {
     "id": "PAGE-5",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 5",
-    "title": "Introduction to Reproductive Health — Page 5",
+    "title": "INTRODUCTION TO REPRODUCTIVE HEALTH — PAGE 5",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Role of healthcare workers (a–f) and role of educators (a–d).",
     "notes": [
-      "5. Role of Healthcare Workers and Educators — Role of Healthcare Workers:",
-      "a. Health Education: Teach communities about reproductive health, hygiene, and disease prevention.",
-      "b. Family Planning Services: Provide counseling and contraceptive methods.",
-      "c. Maternal and Child Care: Offer antenatal, delivery, and postnatal services.",
-      "d. Disease Prevention and Treatment: Diagnose and treat STIs and reproductive illnesses.",
-      "e. Counseling and Emotional Support: Support patients facing reproductive health challenges.",
-      "f. Advocacy: Promote reproductive rights and access to healthcare services.",
-      "Role of Educators:",
-      "a. Providing Accurate Information: Teach learners correct reproductive health knowledge.",
-      "b. Promoting Responsible Behavior: Encourage abstinence, self-control, and responsible choices.",
-      "c. Reducing Stigma: Help communities discuss reproductive health issues openly and respectfully.",
-      "d. Guiding Adolescents (continued on Page 6)."
+      "**5. ROLE OF HEALTHCARE WORKERS AND EDUCATORS — ROLE OF HEALTHCARE WORKERS:**",
+      "**A. HEALTH EDUCATION: Teach communities about reproductive health, hygiene, and disease prevention.**",
+      "**B. FAMILY PLANNING SERVICES: Provide counseling and contraceptive methods.**",
+      "**C. MATERNAL AND CHILD CARE: Offer antenatal, delivery, and postnatal services.**",
+      "**D. DISEASE PREVENTION AND TREATMENT: Diagnose and treat STIs and reproductive illnesses.**",
+      "**E. COUNSELING AND EMOTIONAL SUPPORT: Support patients facing reproductive health challenges.**",
+      "**F. ADVOCACY: Promote reproductive rights and access to healthcare services.**",
+      "**ROLE OF EDUCATORS:**",
+      "**A. PROVIDING ACCURATE INFORMATION: Teach learners correct reproductive health knowledge.**",
+      "**B. PROMOTING RESPONSIBLE BEHAVIOR: Encourage abstinence, self-control, and responsible choices.**",
+      "**C. REDUCING STIGMA: Help communities discuss reproductive health issues openly and respectfully.**",
+      "**D. GUIDING ADOLESCENTS (continued on Page 6).**"
     ]
   },
   {
     "id": "PAGE-6",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 6",
-    "title": "Educators & Module 2: Male Reproductive Anatomy — Page 6",
+    "title": "EDUCATORS & MODULE 2: MALE REPRODUCTIVE ANATOMY — PAGE 6",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Completion of educator roles, start of Module 2: Anatomy and Physiology of the Reproductive System, male anatomy definition, and testes.",
     "notes": [
-      "5.d. Guiding Adolescents (continued): Support young people during puberty and emotional development.",
-      "e. Community Awareness: Conduct seminars, workshops, and outreach programs.",
-      "Module 2: Anatomy and Physiology of the Reproductive System",
-      "1. Male Reproductive Anatomy — Definition: The male reproductive system consists of organs responsible for producing, storing, and delivering sperm for reproduction.",
-      "Main Parts of the Male Reproductive System:",
-      "a. Testes (Testicles) (continued on Page 7–8)."
+      "**5.D. GUIDING ADOLESCENTS (CONTINUED): Support young people during puberty and emotional development.**",
+      "**E. COMMUNITY AWARENESS: Conduct seminars, workshops, and outreach programs.**",
+      "**MODULE 2: ANATOMY AND PHYSIOLOGY OF THE REPRODUCTIVE SYSTEM**",
+      "**1. MALE REPRODUCTIVE ANATOMY — DEFINITION: The male reproductive system consists of organs responsible for producing, storing, and delivering sperm for reproduction.**",
+      "**MAIN PARTS OF THE MALE REPRODUCTIVE SYSTEM:**",
+      "**A. TESTES (TESTICLES) (continued on Page 7–8).**"
     ]
   },
   {
     "id": "PAGE-7",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 7",
-    "title": "Penis Internal Anatomy & Anatomy of the Testicle — Page 7",
+    "title": "PENIS INTERNAL ANATOMY & ANATOMY OF THE TESTICLE — PAGE 7",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Labeled anatomical diagrams for Penis Internal Anatomy and Anatomy of the Testicle.",
     "notes": [
-      "Diagram — Penis Internal Anatomy: Urinary bladder, Ampulla, Prostate, Seminal vesicle, Bulbourethral gland, Ejaculatory duct, Bulb, Corpus spongiosum, Crus penis, Corpus cavernosum, Urethra, Vas deferens, Epididymis, Deep artery, Ductuli efferentes, Glans penis, Rete testis, Testis, Septae, Tunica albuginea, External urethral orifice, Seminiferous tubules.",
-      "Diagram — Anatomy of the Testicle: Spermatic cord, Blood vessels, Ductus deferens, Head of epididymis, Epididymis, Testis, Fibrous capsule, Tail of epididymis."
+      "**DIAGRAM — PENIS INTERNAL ANATOMY: Urinary bladder, Ampulla, Prostate, Seminal vesicle, Bulbourethral gland, Ejaculatory duct, Bulb, Corpus spongiosum, Crus penis, Corpus cavernosum, Urethra, Vas deferens, Epididymis, Deep artery, Ductuli efferentes, Glans penis, Rete testis, Testis, Septae, Tunica albuginea, External urethral orifice, Seminiferous tubules.**",
+      "**DIAGRAM — ANATOMY OF THE TESTICLE: Spermatic cord, Blood vessels, Ductus deferens, Head of epididymis, Epididymis, Testis, Fibrous capsule, Tail of epididymis.**"
     ]
   },
   {
     "id": "PAGE-8",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 8",
-    "title": "Reproductive System of Male: Testes, Scrotum & Epididymis — Page 8",
+    "title": "REPRODUCTIVE SYSTEM OF MALE: TESTES, SCROTUM & EPIDIDYMIS — PAGE 8",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Male reproductive system diagram and functions of testes, scrotum, and epididymis.",
     "notes": [
-      "Diagram — Reproductive System of Male: Adrenal gland, Kidney, Ureter, Bladder, Seminal Vesicle, Prostate Gland, Vas Deferens, Urogenital Orifice, Epididymis, Penis, Testis, Scrotal Sac.",
-      "Biology — Reproductive System of Male — Functions: Produce sperm cells; Produce the hormone testosterone.",
-      "b. Scrotum: A sac-like structure that holds the testes outside the body. Functions: Protects the testes; Maintains proper temperature for sperm production.",
-      "c. Epididymis: A coiled tube located behind each testis. Functions: Stores sperm; Allows sperm to mature (continued on Page 9)."
+      "**DIAGRAM — REPRODUCTIVE SYSTEM OF MALE: Adrenal gland, Kidney, Ureter, Bladder, Seminal Vesicle, Prostate Gland, Vas Deferens, Urogenital Orifice, Epididymis, Penis, Testis, Scrotal Sac.**",
+      "**BIOLOGY — REPRODUCTIVE SYSTEM OF MALE — FUNCTIONS: Produce sperm cells; Produce the hormone testosterone.**",
+      "**B. SCROTUM: A sac-like structure that holds the testes outside the body. FUNCTIONS: Protects the testes; Maintains proper temperature for sperm production.**",
+      "**C. EPIDIDYMIS: A coiled tube located behind each testis. FUNCTIONS: Stores sperm; Allows sperm to mature (continued on Page 9).**"
     ]
   },
   {
     "id": "PAGE-9",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 9",
-    "title": "Male Reproductive Organs: Vas Deferens to Penis — Page 9",
+    "title": "MALE REPRODUCTIVE ORGANS: VAS DEFERENS TO PENIS — PAGE 9",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Continuation of epididymis and functions of vas deferens, seminal vesicles, prostate gland, urethra, and penis.",
     "notes": [
-      "c. Epididymis — Function (continued): Allows sperm to mature.",
-      "d. Vas Deferens: A muscular tube that carries sperm from the epididymis. Function: Transports sperm to the urethra.",
-      "e. Seminal Vesicles: Glands located behind the bladder. Functions: Produce fluid that nourishes sperm; Form part of semen.",
-      "f. Prostate Gland: Located below the bladder. Function: Produces alkaline fluid that protects sperm.",
-      "g. Urethra: A tube passing through the penis. Functions: Carries urine; Carries semen during ejaculation.",
-      "h. Penis: External male reproductive organ. Functions: Deposits sperm into the female reproductive tract; Passage for urine."
+      "**C. EPIDIDYMIS — FUNCTION (CONTINUED): Allows sperm to mature.**",
+      "**D. VAS DEFERENS: A muscular tube that carries sperm from the epididymis. FUNCTION: Transports sperm to the urethra.**",
+      "**E. SEMINAL VESICLES: Glands located behind the bladder. FUNCTIONS: Produce fluid that nourishes sperm; Form part of semen.**",
+      "**F. PROSTATE GLAND: Located below the bladder. FUNCTION: Produces alkaline fluid that protects sperm.**",
+      "**G. URETHRA: A tube passing through the penis. FUNCTIONS: Carries urine; Carries semen during ejaculation.**",
+      "**H. PENIS: External male reproductive organ. FUNCTIONS: Deposits sperm into the female reproductive tract; Passage for urine.**"
     ]
   },
   {
     "id": "PAGE-10",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 10",
-    "title": "Female Reproductive Anatomy & Ovaries — Page 10",
+    "title": "FEMALE REPRODUCTIVE ANATOMY & OVARIES — PAGE 10",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Definition of female reproductive anatomy and introduction to ovaries.",
     "notes": [
-      "2. Female Reproductive Anatomy — Definition: The female reproductive system consists of organs involved in egg production, fertilization, pregnancy, and childbirth.",
-      "Main Parts of the Female Reproductive System:",
-      "a. Ovaries (functions continued on Page 13)."
+      "**2. FEMALE REPRODUCTIVE ANATOMY — DEFINITION: The female reproductive system consists of organs involved in egg production, fertilization, pregnancy, and childbirth.**",
+      "**MAIN PARTS OF THE FEMALE REPRODUCTIVE SYSTEM:**",
+      "**A. OVARIES (functions continued on Page 13).**"
     ]
   },
   {
     "id": "PAGE-11",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 11",
-    "title": "Female Reproductive System Diagram (Sagittal View) — Page 11",
+    "title": "FEMALE REPRODUCTIVE SYSTEM DIAGRAM (SAGITTAL VIEW) — PAGE 11",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Labeled sagittal diagram of the female reproductive system.",
     "notes": [
-      "Diagram — Female Reproductive System: Ovary, Cervix, Urethra, Rectum, Pubic symphysis, Vagina, Labium, Anus, Vaginal orifice."
+      "**DIAGRAM — FEMALE REPRODUCTIVE SYSTEM: Ovary, Cervix, Urethra, Rectum, Pubic symphysis, Vagina, Labium, Anus, Vaginal orifice.**"
     ]
   },
   {
     "id": "PAGE-12",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 12",
-    "title": "Reproductive System of Female Diagram (Uterus & Tubes) — Page 12",
+    "title": "REPRODUCTIVE SYSTEM OF FEMALE DIAGRAM (UTERUS & TUBES) — PAGE 12",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Labeled diagrams showing fallopian tubes, uterus, layers, cervix, vagina, and ovaries.",
     "notes": [
-      "Diagram — Female Reproductive Tract: Fallopian Tube, Uterus, Fundus, Uterine Tube, Fimbriae, Ovary, Endometrium, Myometrium, Vagina, Cervix.",
-      "Diagram — Biology: Reproductive System of Female (uterus, fallopian tubes, and ovaries overview)."
+      "**DIAGRAM — FEMALE REPRODUCTIVE TRACT: Fallopian Tube, Uterus, Fundus, Uterine Tube, Fimbriae, Ovary, Endometrium, Myometrium, Vagina, Cervix.**",
+      "**DIAGRAM — BIOLOGY: REPRODUCTIVE SYSTEM OF FEMALE (uterus, fallopian tubes, and ovaries overview).**"
     ]
   },
   {
     "id": "PAGE-13",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 13",
-    "title": "Female Reproductive Organs: Ovaries to Vagina — Page 13",
+    "title": "FEMALE REPRODUCTIVE ORGANS: OVARIES TO VAGINA — PAGE 13",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Functions of ovaries, fallopian tubes, uterus, endometrium, cervix, and vagina.",
     "notes": [
-      "a. Ovaries — Functions: Produce ova (eggs); Produce estrogen and progesterone.",
-      "b. Fallopian Tubes (Oviducts) — Functions: Transport eggs from ovaries to uterus; Site of fertilization.",
-      "c. Uterus (Womb) — Functions: Supports growth of fetus during pregnancy; Contracts during childbirth.",
-      "d. Endometrium: Inner lining of the uterus. Functions: Thickens monthly for implantation; Sheds during menstruation if pregnancy does not occur.",
-      "e. Cervix: Lower narrow part of the uterus. Functions: Connects uterus to vagina; Opens during childbirth.",
-      "f. Vagina — Functions: Receives penis during intercourse; Birth canal during delivery; Passage for menstrual flow."
+      "**A. OVARIES — FUNCTIONS: Produce ova (eggs); Produce estrogen and progesterone.**",
+      "**B. FALLOPIAN TUBES (OVIDUCTS) — FUNCTIONS: Transport eggs from ovaries to uterus; Site of fertilization.**",
+      "**C. UTERUS (WOMB) — FUNCTIONS: Supports growth of fetus during pregnancy; Contracts during childbirth.**",
+      "**D. ENDOMETRIUM: Inner lining of the uterus. FUNCTIONS: Thickens monthly for implantation; Sheds during menstruation if pregnancy does not occur.**",
+      "**E. CERVIX: Lower narrow part of the uterus. FUNCTIONS: Connects uterus to vagina; Opens during childbirth.**",
+      "**F. VAGINA — FUNCTIONS: Receives penis during intercourse; Birth canal during delivery; Passage for menstrual flow.**"
     ]
   },
   {
     "id": "PAGE-14",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 14",
-    "title": "Vulva, Organ Functions & Introduction to Hormones — Page 14",
+    "title": "VULVA, ORGAN FUNCTIONS & INTRODUCTION TO HORMONES — PAGE 14",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Vulva functions, male and female reproductive organ functions, definition of hormones, and testosterone.",
     "notes": [
-      "g. Vulva: External female genital structures. Functions: Protect reproductive openings; Contribute to sexual arousal.",
-      "3. Functions of Reproductive Organs — Male Reproductive Functions: Production of sperm; Production of male hormones; Transport and delivery of sperm.",
-      "3. Functions of Reproductive Organs — Female Reproductive Functions: Production of eggs; Support fertilization; Nourish and protect developing fetus; Enable childbirth.",
-      "4. Hormones and Reproductive Functions — Definition of Hormones: Hormones are chemical messengers produced by glands that regulate body functions.",
-      "Major Reproductive Hormones:",
-      "a. Testosterone: Produced by the testes. Functions (continued on Page 15)."
+      "**G. VULVA: External female genital structures. FUNCTIONS: Protect reproductive openings; Contribute to sexual arousal.**",
+      "**3. FUNCTIONS OF REPRODUCTIVE ORGANS — MALE REPRODUCTIVE FUNCTIONS: Production of sperm; Production of male hormones; Transport and delivery of sperm.**",
+      "**3. FUNCTIONS OF REPRODUCTIVE ORGANS — FEMALE REPRODUCTIVE FUNCTIONS: Production of eggs; Support fertilization; Nourish and protect developing fetus; Enable childbirth.**",
+      "**4. HORMONES AND REPRODUCTIVE FUNCTIONS — DEFINITION OF HORMONES: Hormones are chemical messengers produced by glands that regulate body functions.**",
+      "**MAJOR REPRODUCTIVE HORMONES:**",
+      "**A. TESTOSTERONE: Produced by the testes. FUNCTIONS (continued on Page 15).**"
     ]
   },
   {
     "id": "PAGE-15",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 15",
-    "title": "Major Reproductive Hormones: Testosterone to Prolactin — Page 15",
+    "title": "MAJOR REPRODUCTIVE HORMONES: TESTOSTERONE TO PROLACTIN — PAGE 15",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Functions of testosterone, estrogen, progesterone, FSH, LH, and introduction to prolactin.",
     "notes": [
-      "a. Testosterone — Functions: Development of male characteristics; Sperm production; Sexual drive.",
-      "b. Estrogen: Produced mainly by the ovaries. Functions: Development of female characteristics; Regulation of menstrual cycle; Thickening of uterine lining.",
-      "c. Progesterone: Produced by the ovaries after ovulation. Functions: Maintains pregnancy; Prepares uterus for implantation.",
-      "d. Follicle-Stimulating Hormone (FSH): Produced by the pituitary gland. Functions: Stimulates sperm production in males; Stimulates egg development in females.",
-      "e. Luteinizing Hormone (LH): Produced by the pituitary gland. Functions: Triggers ovulation in females; Stimulates testosterone production in males.",
-      "f. Prolactin: Produced by the pituitary gland. Function (continued on Page 16)."
+      "**A. TESTOSTERONE — FUNCTIONS: Development of male characteristics; Sperm production; Sexual drive.**",
+      "**B. ESTROGEN: Produced mainly by the ovaries. FUNCTIONS: Development of female characteristics; Regulation of menstrual cycle; Thickening of uterine lining.**",
+      "**C. PROGESTERONE: Produced by the ovaries after ovulation. FUNCTIONS: Maintains pregnancy; Prepares uterus for implantation.**",
+      "**D. FOLLICLE-STIMULATING HORMONE (FSH): Produced by the pituitary gland. FUNCTIONS: Stimulates sperm production in males; Stimulates egg development in females.**",
+      "**E. LUTEINIZING HORMONE (LH): Produced by the pituitary gland. FUNCTIONS: Triggers ovulation in females; Stimulates testosterone production in males.**",
+      "**F. PROLACTIN: Produced by the pituitary gland. FUNCTION (continued on Page 16).**"
     ]
   },
   {
     "id": "PAGE-16",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 16",
-    "title": "Prolactin & Menstrual Cycle (Menstrual & Follicular Phases) — Page 16",
+    "title": "PROLACTIN & MENSTRUAL CYCLE (MENSTRUAL & FOLLICULAR PHASES) — PAGE 16",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Prolactin function, definition and average length of the menstrual cycle, menstrual phase, and follicular phase.",
     "notes": [
-      "f. Prolactin — Function: Stimulates milk production after childbirth.",
-      "5. Menstrual Cycle and Ovulation — Definition of Menstrual Cycle: The menstrual cycle is the monthly series of hormonal and physical changes in the female reproductive system preparing for pregnancy.",
-      "Average Length: Usually 28 days; May vary between individuals.",
-      "Phases of the Menstrual Cycle:",
-      "a. Menstrual Phase (Days 1–5): What Happens — Shedding of uterine lining; Menstrual bleeding occurs. Hormone Activity — Low estrogen and progesterone.",
-      "b. Follicular Phase (Days 1–13): What Happens — Ovarian follicles develop; Uterine lining thickens. Hormone Activity — Increased FSH and estrogen."
+      "**F. PROLACTIN — FUNCTION: Stimulates milk production after childbirth.**",
+      "**5. MENSTRUAL CYCLE AND OVULATION — DEFINITION OF MENSTRUAL CYCLE: The menstrual cycle is the monthly series of hormonal and physical changes in the female reproductive system preparing for pregnancy.**",
+      "**AVERAGE LENGTH: Usually 28 days; May vary between individuals.**",
+      "**PHASES OF THE MENSTRUAL CYCLE:**",
+      "**A. MENSTRUAL PHASE (DAYS 1–5): WHAT HAPPENS — Shedding of uterine lining; Menstrual bleeding occurs. HORMONE ACTIVITY — Low estrogen and progesterone.**",
+      "**B. FOLLICULAR PHASE (DAYS 1–13): WHAT HAPPENS — Ovarian follicles develop; Uterine lining thickens. HORMONE ACTIVITY — Increased FSH and estrogen.**"
     ]
   },
   {
     "id": "PAGE-17",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 17",
-    "title": "Ovulation Phase, Luteal Phase & Ovulation Definition — Page 17",
+    "title": "OVULATION PHASE, LUTEAL PHASE & OVULATION DEFINITION — PAGE 17",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Ovulation phase, luteal phase, outcomes if fertilization does not occur, and definition of ovulation.",
     "notes": [
-      "c. Ovulation Phase (Day 14): What Happens — Mature egg released from ovary. Hormone Activity — Sudden increase in LH triggers ovulation.",
-      "d. Luteal Phase (Days 15–28): What Happens — Corpus luteum forms; Uterus prepared for pregnancy. Hormone Activity — Increased progesterone.",
-      "If fertilization does not occur: Hormone levels fall; Menstruation begins again.",
-      "Ovulation — Definition: Ovulation is the release of a mature egg from the ovary."
+      "**C. OVULATION PHASE (DAY 14): WHAT HAPPENS — Mature egg released from ovary. HORMONE ACTIVITY — Sudden increase in LH triggers ovulation.**",
+      "**D. LUTEAL PHASE (DAYS 15–28): WHAT HAPPENS — Corpus luteum forms; Uterus prepared for pregnancy. HORMONE ACTIVITY — Increased progesterone.**",
+      "**IF FERTILIZATION DOES NOT OCCUR: Hormone levels fall; Menstruation begins again.**",
+      "**OVULATION — DEFINITION: Ovulation is the release of a mature egg from the ovary.**"
     ]
   },
   {
     "id": "PAGE-18",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 18",
-    "title": "Menstrual Cycle Diagrams & Hormonal Graph — Page 18",
+    "title": "MENSTRUAL CYCLE DIAGRAMS & HORMONAL GRAPH — PAGE 18",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Visual diagrams showing stages of the menstrual cycle, ovarian cycle, hormone levels, and endometrium changes.",
     "notes": [
-      "Diagram — Stages of the Menstrual Cycle: Tracks days across the cycle (menstruation, follicular development, ovulation, and luteal phase).",
-      "Diagram — Menstrual Cycle Overview: Compares Ovarian cycle, Hormones (LH, estrogen, progesterone, FSH), and Endometrium across Follicular phase, Ovulation (Day 14), and Luteal phase up to Day 28, alongside Menstruation, Follicular phase, Ovulation, and Luteal phase diagrams."
+      "**DIAGRAM — STAGES OF THE MENSTRUAL CYCLE: Tracks days across the cycle (menstruation, follicular development, ovulation, and luteal phase).**",
+      "**DIAGRAM — MENSTRUAL CYCLE OVERVIEW: Compares Ovarian cycle, Hormones (LH, estrogen, progesterone, FSH), and Endometrium across Follicular phase, Ovulation (Day 14), and Luteal phase up to Day 28, alongside Menstruation, Follicular phase, Ovulation, and Luteal phase diagrams.**"
     ]
   },
   {
     "id": "PAGE-19",
-    "moduleName": "Reproductive Health",
+    "moduleName": "REPRODUCTIVE HEALTH",
     "moduleNumber": "Page 19",
-    "title": "Ovarian Follicle Diagram, Signs of Ovulation & Importance — Page 19",
+    "title": "OVARIAN FOLLICLE DIAGRAM, SIGNS OF OVULATION & IMPORTANCE — PAGE 19",
     "date": "Covenant Hope College • Student ID: 0160",
     "summary": "Follicular/luteal progression diagram, signs of ovulation, and importance of understanding the menstrual cycle.",
     "notes": [
-      "Diagram — Menstrual Cycle (Days 1–28): Follicular Phase (Days 1–13: primary follicle, follicular cells, secondary oocyte, follicular fluid, mature Graafian follicle), Ovulation Day 14 (ruptured follicle), and Luteal Phase (Days 15–28: early corpus luteum, corpus luteum fully formed, atretic follicle, corpus albicans).",
-      "Signs of Ovulation: Mild lower abdominal pain; Increase in cervical mucus; Slight rise in body temperature.",
-      "Importance of Understanding the Menstrual Cycle: Helps in family planning; Assists in identifying fertile periods; Helps detect reproductive health problems; Promotes reproductive awareness."
+      "**DIAGRAM — MENSTRUAL CYCLE (DAYS 1–28): Follicular Phase (Days 1–13: primary follicle, follicular cells, secondary oocyte, follicular fluid, mature Graafian follicle), Ovulation Day 14 (ruptured follicle), and Luteal Phase (Days 15–28: early corpus luteum, corpus luteum fully formed, atretic follicle, corpus albicans).**",
+      "**SIGNS OF OVULATION: Mild lower abdominal pain; Increase in cervical mucus; Slight rise in body temperature.**",
+      "**IMPORTANCE OF UNDERSTANDING THE MENSTRUAL CYCLE: Helps in family planning; Assists in identifying fertile periods; Helps detect reproductive health problems; Promotes reproductive awareness.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-1",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 1",
+    "title": "PRIMARY HEALTH CARE — PAGE 1",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Definition and concept of Primary Health Care (PHC), key features, history and development (1948 WHO formation & 1978 Alma-Ata Conference), and introduction to the Alma-Ata Declaration.",
+    "notes": [
+      "**1. DEFINITION AND CONCEPT OF PRIMARY HEALTH CARE: Primary Health Care (PHC) refers to essential health care that is practical, scientifically sound, socially acceptable, and made universally accessible to individuals and families in the community through their full participation and at a cost the community can afford.**",
+      "**PHC is the first level of contact between individuals, families, and the health care system. It focuses on prevention, health promotion, treatment, rehabilitation, and community participation.**",
+      "**KEY FEATURES OF PHC: Accessible to everyone; Community-based; Preventive and curative; Affordable and sustainable; Promotes self-reliance and participation.**",
+      "**2. HISTORY AND DEVELOPMENT OF PHC: Before PHC was introduced, many health systems focused mainly on urban hospitals and curative services, leaving rural communities without proper care.**",
+      "**The global movement for PHC gained strength after the international conference held in Alma-Ata, Kazakhstan, in 1978 under the leadership of the World Health Organization and United Nations Children's Fund.**",
+      "**This conference emphasized that health is a fundamental human right and that governments should provide accessible health services to all citizens.**",
+      "**DEVELOPMENT OF PHC — 1948: Formation of the World Health Organization.**",
+      "**DEVELOPMENT OF PHC — 1978: Alma-Ata Declaration established PHC as the key strategy for achieving global health.**",
+      "**DEVELOPMENT OF PHC — \"Health for All\" became the major global health goal.**",
+      "**DEVELOPMENT OF PHC — Countries began integrating community-based services into national health systems.**",
+      "**3. THE ALMA-ATA DECLARATION: The Alma-Ata Declaration was adopted in 1978 in Alma-Ata (now Almaty, Kazakhstan) (continued on Page 2).**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-2",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 2",
+    "title": "PRIMARY HEALTH CARE — PAGE 2",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Main points and slogan of the Alma-Ata Declaration, plus the five principles of Primary Health Care (Equity, Community Participation, Inter sectoral Collaboration, Appropriate Technology, and Accessibility).",
+    "notes": [
+      "**MAIN POINTS OF THE DECLARATION: Health is a basic human right; Inequality in health care is unacceptable; Governments are responsible for the health of their people; Community participation is essential; Primary Health Care is the key to achieving \"Health for All.\"**",
+      "**SLOGAN: \"Health for All by the Year 2000\". Although the goal was not fully achieved, the declaration remains the foundation of modern community health systems.**",
+      "**4. PRINCIPLES OF PRIMARY HEALTH CARE — A. EQUITY: Health services should be distributed fairly to all people regardless of income, gender, religion, or location.**",
+      "**4. PRINCIPLES OF PRIMARY HEALTH CARE — B. COMMUNITY PARTICIPATION: People should actively participate in planning and implementing health programs in their communities.**",
+      "**4. PRINCIPLES OF PRIMARY HEALTH CARE — C. INTER SECTORAL COLLABORATION: Different sectors such as education, agriculture, water, housing, and transportation should work together to improve health.**",
+      "**4. PRINCIPLES OF PRIMARY HEALTH CARE — D. APPROPRIATE TECHNOLOGY: Health technology and methods used should be affordable, practical, and suitable for community needs.**",
+      "**4. PRINCIPLES OF PRIMARY HEALTH CARE — E. ACCESSIBILITY: Health services should be physically, economically, and socially accessible to everyone.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-3",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 3",
+    "title": "PRIMARY HEALTH CARE — PAGE 3",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Goals and objectives of Primary Health Care (PHC) and the importance of PHC in community and national development.",
+    "notes": [
+      "**5. GOALS AND OBJECTIVES OF PHC — GOALS: To improve the health status of communities; To reduce disease and death rates; To provide universal access to health services; To promote healthy living.**",
+      "**5. GOALS AND OBJECTIVES OF PHC — OBJECTIVES: Provide preventive and curative services; Educate communities about health; Encourage healthy lifestyles; Ensure maternal and child welfare; Prevent communicable and non-communicable diseases.**",
+      "**6. IMPORTANCE OF PHC IN COMMUNITY DEVELOPMENT: Primary Health Care contributes greatly to national and community development.**",
+      "**6. IMPORTANCE OF PHC IN COMMUNITY DEVELOPMENT — IMPORTANCE: Reduces illness and mortality; Improves productivity of citizens; Promotes healthy families; Encourages community self-reliance; Reduces health care costs; Improves sanitation and hygiene; Supports poverty reduction.**",
+      "**Healthy communities are more productive socially and economically.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-4",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 4",
+    "title": "PRIMARY HEALTH CARE — PAGE 4",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Differences between primary, secondary, and tertiary care with referral examples, plus Module 2: Equity and Social Justice.",
+    "notes": [
+      "**7. DIFFERENCE BETWEEN PRIMARY, SECONDARY, AND TERTIARY CARE — PRIMARY CARE: First point of contact for basic health services (Examples: Community clinics, health centers).**",
+      "**7. DIFFERENCE BETWEEN PRIMARY, SECONDARY, AND TERTIARY CARE — SECONDARY CARE: Specialized care provided after referral (Example: District hospitals).**",
+      "**7. DIFFERENCE BETWEEN PRIMARY, SECONDARY, AND TERTIARY CARE — TERTIARY CARE: Highly specialized and advanced medical care (Examples: Teaching hospitals, specialist hospitals).**",
+      "**REFERRAL EXAMPLE: A patient visits a local clinic for malaria treatment -> Primary care; The patient is referred to a district hospital for complications -> Secondary care; The patient is transferred to a teaching hospital for specialist treatment -> Tertiary care.**",
+      "**MODULE 2: PRINCIPLES AND COMPONENTS OF PHC**",
+      "**1. EQUITY AND SOCIAL JUSTICE: Equity means fairness in the distribution of health services so everyone has equal opportunity to receive quality health care. Social justice ensures that vulnerable groups such as children, pregnant women, the poor, and rural populations are not neglected.**",
+      "**1. EQUITY AND SOCIAL JUSTICE — IMPORTANCE: Reduces inequality; Promotes human dignity; Improves overall community health.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-5",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 5",
+    "title": "PRIMARY HEALTH CARE — PAGE 5",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Community participation, inter-sectoral collaboration, and introduction to appropriate technology.",
+    "notes": [
+      "**2. COMMUNITY PARTICIPATION — INVOLVEMENT AREAS: Community members should be involved in identifying health problems, planning solutions, implementing programs, and evaluating outcomes.**",
+      "**2. COMMUNITY PARTICIPATION — BENEFITS: Encourages ownership; Improves sustainability; Builds trust between health workers and communities.**",
+      "**3. INTER SECTORAL COLLABORATION: Health cannot be improved by the health sector alone. Different sectors contribute to health: Education -> health awareness; Agriculture -> food supply; Water sector -> clean water; Housing -> safe living environment.**",
+      "**3. INTER SECTORAL COLLABORATION — IMPORTANCE: Improves public health outcomes; Promotes national development; Reduces disease burden.**",
+      "**4. APPROPRIATE TECHNOLOGY: Refers to simple, affordable, and effective health methods acceptable to the community (examples continued on Page 6).**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-6",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 6",
+    "title": "PRIMARY HEALTH CARE — PAGE 6",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Appropriate technology examples and characteristics, accessibility and affordability, and essential PHC component (Health Education).",
+    "notes": [
+      "**4. APPROPRIATE TECHNOLOGY — EXAMPLES: Oral Rehydration Therapy (ORT); Hand washing facilities; Mosquito-treated bed nets; Local health education materials.**",
+      "**4. APPROPRIATE TECHNOLOGY — CHARACTERISTICS: Affordable; Easy to use; Sustainable; Scientifically sound.**",
+      "**5. ACCESSIBILITY AND AFFORDABILITY — REQUIREMENTS: Health services should be available to everyone, within reasonable distance, affordable in cost, and acceptable culturally and socially.**",
+      "**5. ACCESSIBILITY AND AFFORDABILITY — BARRIERS TO ACCESSIBILITY: Poverty; Poor roads; Lack of health facilities; Cultural beliefs; Shortage of health workers.**",
+      "**6. ESSENTIAL COMPONENTS OF PHC — A. HEALTH EDUCATION: Teaching people about disease prevention, hygiene, nutrition, family planning, and healthy lifestyles.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-7",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 7",
+    "title": "PRIMARY HEALTH CARE — PAGE 7",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Essential PHC components: nutrition and food supply, safe water and sanitation, maternal and child health (MCH), and immunization.",
+    "notes": [
+      "**6.B. NUTRITION AND FOOD SUPPLY: Good nutrition is necessary for growth, immunity, and healthy living. Focus areas: Balanced diet; Prevention of malnutrition; Food security; Nutrition education.**",
+      "**6.C. SAFE WATER AND SANITATION — PROVISION OF: Clean drinking water; Proper waste disposal; Environmental cleanliness; Toilets and sewage systems.**",
+      "**6.C. SAFE WATER AND SANITATION — BENEFITS: Prevents cholera, typhoid, and diarrhea; Promotes healthy living.**",
+      "**6.D. MATERNAL AND CHILD HEALTH (MCH) — SERVICES: Antenatal care; Delivery care; Postnatal care; Child growth monitoring; Family planning.**",
+      "**6.D. MATERNAL AND CHILD HEALTH (MCH) — IMPORTANCE: Reduces maternal mortality; Reduces infant mortality; Promotes healthy families.**",
+      "**6.E. IMMUNIZATION: Vaccination protects people from infectious diseases (common vaccines continued on Page 8).**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-8",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 8",
+    "title": "PRIMARY HEALTH CARE — PAGE 8",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Common vaccines and immunization importance, prevention and control of endemic diseases, and treatment of common diseases and injuries.",
+    "notes": [
+      "**6.E. IMMUNIZATION — COMMON VACCINES: BCG; Polio; Measles; Hepatitis B; Tetanus.**",
+      "**6.E. IMMUNIZATION — IMPORTANCE: Prevents outbreaks; Reduces child deaths; Builds community immunity.**",
+      "**6.F. PREVENTION AND CONTROL OF ENDEMIC DISEASES: Endemic diseases are diseases commonly found in a particular area. Examples in Africa: Malaria; Tuberculosis; HIV/AIDS.**",
+      "**6.F. PREVENTION AND CONTROL OF ENDEMIC DISEASES — CONTROL MEASURES: Health education; Early diagnosis; Vector control; Vaccination; Proper treatment.**",
+      "**6.G. TREATMENT OF COMMON DISEASES AND INJURIES: PHC provides basic treatment for malaria, diarrhea, respiratory infections, minor injuries, and fever. OBJECTIVES: Early treatment (continued on Page 9).**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-9",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 9",
+    "title": "PRIMARY HEALTH CARE — PAGE 9",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Completion of treatment objectives, provision of essential drugs, and start of Module 3: Meaning of Community Health.",
+    "notes": [
+      "**6.G. TREATMENT OF COMMON DISEASES AND INJURIES — OBJECTIVES (CONTINUED): Prevention of complications; Reduction in mortality.**",
+      "**6.H. PROVISION OF ESSENTIAL DRUGS: Essential drugs are medicines needed to meet the priority health needs of the population.**",
+      "**6.H. PROVISION OF ESSENTIAL DRUGS — CHARACTERISTICS: Safe; Effective; Affordable; Available at all times.**",
+      "**6.H. PROVISION OF ESSENTIAL DRUGS — EXAMPLES: Antibiotics; Antimalarial drugs; Pain relievers; Vaccines.**",
+      "**MODULE 3: COMMUNITY HEALTH AND COMMUNITY DIAGNOSIS**",
+      "**1. MEANING OF COMMUNITY HEALTH: Refers to the health status of a group of people living within a particular geographical area or sharing common characteristics, focusing on improving physical, mental, social, and environmental well-being through organized efforts and informed choices.**",
+      "**1. MEANING OF COMMUNITY HEALTH — KEY EMPHASES: Disease prevention; Health promotion; Community participation; Access to essential health services; Improvement of living conditions.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-10",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 10",
+    "title": "PRIMARY HEALTH CARE — PAGE 10",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Objectives and importance of community health, plus community health assessment purposes and seven steps.",
+    "notes": [
+      "**MODULE 3 — OBJECTIVES OF COMMUNITY HEALTH: To prevent diseases and injuries; To promote healthy lifestyles; To improve quality of life; To reduce mortality and morbidity; To ensure equitable health services.**",
+      "**MODULE 3 — IMPORTANCE OF COMMUNITY HEALTH: Promotes healthy communities; Reduces disease outbreaks; Encourages early treatment; Improves sanitation and hygiene; Enhances productivity and development.**",
+      "**2. COMMUNITY HEALTH ASSESSMENT: The systematic process of collecting, analyzing, and interpreting information about the health needs and problems of a community. Helps health workers understand major health problems, available health resources, risk factors contributing to diseases, and community strengths and weaknesses.**",
+      "**2. COMMUNITY HEALTH ASSESSMENT — PURPOSES: Identify health needs; Plan health programs; Allocate resources effectively; Monitor community health status; Improve decision-making.**",
+      "**2. COMMUNITY HEALTH ASSESSMENT — STEPS: 1. Data collection; 2. Data analysis; 3. Identification of health problems; 4. Prioritization of problems; 5. Planning interventions; 6. Implementation; 7. Evaluation.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-11",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 11",
+    "title": "PRIMARY HEALTH CARE — PAGE 11",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Sources of community health data, community diagnosis definition and objectives, and comprehensive vs. problem-oriented diagnosis.",
+    "notes": [
+      "**SOURCES OF COMMUNITY HEALTH DATA: Hospitals and clinics; Community surveys; Birth and death records; Interviews and observations; Census reports; Schools and local organization.**",
+      "**3. COMMUNITY DIAGNOSIS: The process of identifying and analyzing health problems, needs, and factors affecting the health of a community (similar to medical diagnosis, but focused on the entire community instead of an individual).**",
+      "**3. COMMUNITY DIAGNOSIS — OBJECTIVES: Identify major community diseases; Determine causes of health problems; Assess available resources; Guide health planning and interventions.**",
+      "**3. COMMUNITY DIAGNOSIS — TYPES: (a) Comprehensive Community Diagnosis — detailed study of demography, environment, nutrition, health services, and social and economic conditions; (b) Problem-Oriented Community Diagnosis — focuses on a specific health problem such as malaria, cholera, HIV/AIDS, or malnutrition.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-12",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 12",
+    "title": "PRIMARY HEALTH CARE — PAGE 12",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Methods used in community diagnosis, community mapping purposes, types, importance, and map components.",
+    "notes": [
+      "**METHODS USED IN COMMUNITY DIAGNOSIS: Interviews; Questionnaires; Observation; Focus group discussions; Physical inspection; Review of health records.**",
+      "**4. COMMUNITY MAPPING: The process of drawing or identifying important features and resources within a community. Helps health workers understand population distribution, health facilities, water sources, schools, roads and transport systems, and areas at risk for diseases.**",
+      "**4. COMMUNITY MAPPING — TYPES: Social mapping; Resource mapping; Risk mapping; Health facility mapping.**",
+      "**4. COMMUNITY MAPPING — IMPORTANCE: Identifies underserved areas; Assists in planning health programs; Helps locate disease-prone areas; Improves emergency response; Enhances resource allocation.**",
+      "**4. COMMUNITY MAPPING — COMPONENTS COMMONLY INCLUDED: Houses; Clinics and hospitals; Markets; Rivers and wells; Schools (continued on Page 13).**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-13",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 13",
+    "title": "PRIMARY HEALTH CARE — PAGE 13",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining map components, identification of community health problems, methods, indicators, and contributing factors.",
+    "notes": [
+      "**4. COMMUNITY MAPPING — COMPONENTS COMMONLY INCLUDED (CONTINUED): Religious centers; Waste disposal sites.**",
+      "**5. IDENTIFICATION OF COMMUNITY HEALTH PROBLEMS: Community health problems are conditions that negatively affect the health of many people within a community.**",
+      "**5. IDENTIFICATION OF COMMUNITY HEALTH PROBLEMS — COMMON PROBLEMS: Malaria; Poor sanitation; Malnutrition; Unsafe drinking water; Maternal mortality; HIV/AIDS; Drug abuse; High infant mortality.**",
+      "**5. IDENTIFICATION OF COMMUNITY HEALTH PROBLEMS — METHODS: Community surveys; Observation; Health statistics; Interviews with community leaders; Household visits; Focus group discussions.**",
+      "**5. IDENTIFICATION OF COMMUNITY HEALTH PROBLEMS — INDICATORS: High disease rates; Increased death rates; Poor environmental sanitation; Poor nutrition; Low immunization coverage.**",
+      "**5. IDENTIFICATION OF COMMUNITY HEALTH PROBLEMS — CONTRIBUTING FACTORS: Poverty; Ignorance; Poor sanitation.**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-14",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 14",
+    "title": "PRIMARY HEALTH CARE — PAGE 14",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining factors contributing to community health problems, priority setting in health care (factors, methods, importance, example), and start of community mobilization strategies.",
+    "notes": [
+      "**5. IDENTIFICATION OF COMMUNITY HEALTH PROBLEMS — CONTRIBUTING FACTORS (CONTINUED): Inadequate health services; Cultural beliefs; Unemployment.**",
+      "**6. PRIORITY SETTING IN HEALTH CARE: The process of deciding which health problems should receive immediate attention and resources. Since resources are limited, not all problems can be addressed at the same time.**",
+      "**6. PRIORITY SETTING IN HEALTH CARE — FACTORS CONSIDERED: Severity of the problem; Number of people affected; Availability of resources; Preventability of the disease; Community concern; Economic impact.**",
+      "**6. PRIORITY SETTING IN HEALTH CARE — COMMON METHODS: Ranking method; Scoring method; Community voting; Expert consultation.**",
+      "**6. PRIORITY SETTING IN HEALTH CARE — IMPORTANCE: Ensures effective use of resources; Focuses attention on urgent problems; Improves health outcomes; Helps proper planning.**",
+      "**6. PRIORITY SETTING IN HEALTH CARE — EXAMPLE: If a community faces both malaria and minor skin infections, malaria may receive higher priority because it causes more deaths and affects more people.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES (continued on Page 15).**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-15",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 15",
+    "title": "PRIMARY HEALTH CARE — PAGE 15",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Definition and objectives of community mobilization, plus strategies (Health Education, Community Meetings, Advocacy, Use of Community Volunteers, and Media and Communication).",
+    "notes": [
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — DEFINITION: Community mobilization is the process of engaging and motivating community members to participate actively in improving their health and well-being.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — OBJECTIVES: Encourage participation; Promote health awareness; Strengthen community ownership; Improve health behaviors.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — A. HEALTH EDUCATION: Teaching people about hygiene, nutrition, disease prevention, and immunization.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — B. COMMUNITY MEETINGS: Organizing meetings with community leaders, youth groups, women's groups, and religious leaders.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — C. ADVOCACY: Influencing leaders and policymakers to support community health programs.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — D. USE OF COMMUNITY VOLUNTEERS: Training local volunteers to educate households, report diseases, and promote sanitation.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — E. MEDIA AND COMMUNICATION (continued on Page 16).**"
+    ]
+  },
+  {
+    "id": "PHC-PAGE-16",
+    "moduleName": "PRIMARY HEALTH CARE",
+    "moduleNumber": "Page 16",
+    "title": "PRIMARY HEALTH CARE — PAGE 16",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Media and communication channels, participation in community projects, and importance of community mobilization (concluding Primary Health Care).",
+    "notes": [
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — E. MEDIA AND COMMUNICATION — USING: Radio; Posters; Drama; Public announcements; Social media.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — F. PARTICIPATION IN COMMUNITY PROJECTS: Encouraging people to contribute labor, materials, or ideas for health projects.**",
+      "**7. COMMUNITY MOBILIZATION STRATEGIES — IMPORTANCE OF COMMUNITY MOBILIZATION: Increases community ownership; Improves acceptance of health programs; Promotes sustainability; Strengthens cooperation between health workers and communities.**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-1",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 1",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 1",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Meaning and definitions of food hygiene (including WHO definition), key areas of food hygiene, and importance of food hygiene in health promotion.",
+    "notes": [
+      "**MODULE 1: INTRODUCTION TO FOOD AND HYGIENE**",
+      "**1. MEANING AND DEFINITION OF FOOD HYGIENE — MEANING: Food hygiene refers to the conditions and practices that help preserve the quality of food and prevent contamination and diseases during production, preparation, storage, distribution, and consumption.**",
+      "**DEFINITIONS OF FOOD HYGIENE: Food hygiene is the practice of keeping food clean and safe to prevent illness; According to the World Health Organization, food hygiene includes all measures necessary to ensure the safety and suitability of food at all stages of the food chain.**",
+      "**KEY AREAS OF FOOD HYGIENE: Safe handling of food; Proper storage of food; Personal cleanliness; Clean utensils and environment; Prevention of contamination.**",
+      "**2. IMPORTANCE OF FOOD HYGIENE IN HEALTH PROMOTION: Food hygiene is essential for maintaining good health and preventing diseases.**",
+      "**IMPORTANCE: Prevents foodborne diseases and infections; Protects consumers from harmful microorganisms; Promotes healthy living; Reduces hospital admissions caused by food poisoning; Improves quality and shelf life of food; Enhances community health and sanitation; Prevents outbreaks of epidemics.**",
+      "**HEALTH PROMOTION THROUGH FOOD HYGIENE: Encourages healthy eating habits; Promotes clean food preparation practices; Supports environmental sanitation; Reduces malnutrition caused by contaminated food.**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-2",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 2",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 2",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Relationship between food, hygiene, and disease prevention; diseases caused by poor food hygiene; ways hygiene prevents disease; objectives of food hygiene; and start of safe food handling principles.",
+    "notes": [
+      "**3. RELATIONSHIP BETWEEN FOOD, HYGIENE, AND PREVENTION — RELATIONSHIP: Food, hygiene, and health are closely connected. Unsafe food can transmit diseases; Poor hygiene allows germs to grow and spread; Good hygiene breaks the chain of infection.**",
+      "**DISEASES CAUSED BY POOR FOOD HYGIENE: Cholera; Typhoid fever; Dysentery; Diarrhea; Food poisoning; Hepatitis A.**",
+      "**WAYS HYGIENE PREVENTS DISEASE: Proper hand washing removes germs; Safe cooking destroys microorganisms; Clean water prevents contamination; Proper storage prevents spoilage.**",
+      "**4. OBJECTIVES OF FOOD HYGIENE — MAIN OBJECTIVES: To ensure food safety; To prevent contamination of food; To protect public health; To reduce food spoilage and waste; To maintain food quality; To prevent foodborne illnesses; To promote cleanliness in food preparation areas.**",
+      "**5. PRINCIPLES OF SAFE FOOD HANDLING — PRINCIPLES: 1. Maintain personal cleanliness (continued on Page 3).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-3",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 3",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 3",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Principles of safe food handling (2–10), WHO Five Keys to Safer Food, and roles and responsibilities of food handlers and consumers.",
+    "notes": [
+      "**5. PRINCIPLES OF SAFE FOOD HANDLING (CONTINUED): 2. Wash hands regularly; 3. Use clean utensils and equipment; 4. Separate raw and cooked foods; 5. Cook food thoroughly; 6. Store food at safe temperatures; 7. Use safe and clean water; 8. Protect food from insects and rodents; 9. Dispose of waste properly; 10. Keep food preparation surfaces clean.**",
+      "**THE FIVE KEYS TO SAFER FOOD (ACCORDING TO THE WORLD HEALTH ORGANIZATION): Keep clean; Separate raw and cooked food; Cook thoroughly; Keep food at safe temperatures; Use safe water and raw materials.**",
+      "**6. ROLES OF FOOD HANDLERS AND CONSUMERS — ROLES OF FOOD HANDLERS: Food handlers are individuals who prepare, cook, serve, package, or sell food.**",
+      "**RESPONSIBILITIES OF FOOD HANDLERS: Maintain personal hygiene; Wash hands before handling food; Wear clean protective clothing; Avoid working while sick; Store food properly; Keep equipment and surfaces clean.**",
+      "**ROLES OF CONSUMERS: Consumers also contribute to food safety.**",
+      "**RESPONSIBILITIES OF CONSUMERS: Buy food from clean environments; Check expiry dates; Store food properly at home; Wash fruits and vegetables; Reheat leftovers properly (continued on Page 4).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-4",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 4",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 4",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Basic concepts of sanitation and cleanliness, plus start of Module 2: Food Safety and Public Health (meaning and goals).",
+    "notes": [
+      "**6. RESPONSIBILITIES OF CONSUMERS (CONTINUED): Practice good kitchen hygiene.**",
+      "**7. BASIC CONCEPTS OF SANITATION AND CLEANLINESS — MEANING OF SANITATION: Sanitation refers to measures taken to maintain clean and healthy environmental conditions.**",
+      "**MEANING OF CLEANLINESS: Cleanliness means keeping the body, food, utensils, and environment free from dirt and germs.**",
+      "**BASIC CONCEPTS: Proper waste disposal; Safe water supply; Pest control; Cleaning and disinfection; Environmental hygiene; Toilet and sewage management.**",
+      "**IMPORTANCE OF SANITATION AND CLEANLINESS: Prevents spread of disease; Maintains healthy surroundings; Reduces contamination; Improves food safety.**",
+      "**MODULE 2: FOOD SAFETY AND PUBLIC HEALTH**",
+      "**1. CONCEPT OF FOOD SAFETY — MEANING OF FOOD SAFETY: Food safety refers to practices that prevent food from becoming harmful to consumers.**",
+      "**GOALS OF FOOD SAFETY: Prevent contamination; Protect consumer health; Ensure food quality; Reduce foodborne illnesses (importance continued on Page 5).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-5",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 5",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 5",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Importance of food safety, foodborne diseases and infections (meaning, common diseases, symptoms, causes), and major causes of food contamination.",
+    "notes": [
+      "**1. CONCEPT OF FOOD SAFETY — IMPORTANCE (CONTINUED): Protects public health; Promotes consumer confidence; Prevents disease outbreaks.**",
+      "**2. FOODBORNE DISEASES AND INFECTIONS — MEANING: Foodborne diseases are illnesses caused by consuming contaminated food or drinks.**",
+      "**COMMON FOODBORNE DISEASES: Cholera; Typhoid fever; Salmonellosis; Dysentery; Food poisoning.**",
+      "**SYMPTOMS: Vomiting; Diarrhea; Fever; Abdominal pain; Dehydration.**",
+      "**CAUSES: Bacteria; Viruses; Parasites; Toxic chemicals.**",
+      "**3. CAUSES OF FOOD CONTAMINATION — MAJOR CAUSES: Poor personal hygiene; Dirty utensils and equipment; Unsafe water; Improper food storage; Cross-contamination; Insects and rodents; Improper cooking.**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-6",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 6",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 6",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Sources of contamination and types of food hazards (Biological, Chemical, and Physical hazards).",
+    "notes": [
+      "**3. CAUSES OF FOOD CONTAMINATION — SOURCES OF CONTAMINATION: Humans; Environment; Animals; Chemicals.**",
+      "**4. TYPES OF FOOD HAZARDS — A. BIOLOGICAL HAZARDS: These are caused by living organisms. Examples: Bacteria; Viruses; Parasites; Fungi. Common Biological Hazards: Salmonella; E. coli; Cholera bacteria.**",
+      "**4. TYPES OF FOOD HAZARDS — B. CHEMICAL HAZARDS: These result from harmful chemicals entering food. Examples: Pesticides; Cleaning agents; Food additives; Heavy metals.**",
+      "**4. TYPES OF FOOD HAZARDS — C. PHYSICAL HAZARDS: These are foreign objects found in food. Examples: Hair; Glass (continued on Page 7).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-7",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 7",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 7",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining physical hazards, prevention and control of foodborne illnesses, impact of unsafe food on public health, and start of food safety regulations and standards.",
+    "notes": [
+      "**4.C. PHYSICAL HAZARDS — EXAMPLES (CONTINUED): Stones; Metal fragments; Plastic pieces.**",
+      "**5. PREVENTION AND CONTROL OF FOODBORNE ILLNESSES — PREVENTION MEASURES: Proper hand washing; Thorough cooking of food; Safe storage temperatures; Use of clean water; Proper sanitation; Pest control; Food inspection.**",
+      "**5. PREVENTION AND CONTROL OF FOODBORNE ILLNESSES — CONTROL MEASURES: Health education; Regular medical screening; Enforcement of food safety laws; Public awareness campaigns.**",
+      "**6. IMPACT OF UNSAFE FOOD ON PUBLIC HEALTH — EFFECTS ON INDIVIDUALS: Illness and death; Malnutrition; Weak immunity.**",
+      "**6. IMPACT OF UNSAFE FOOD ON PUBLIC HEALTH — EFFECTS ON SOCIETY: Increased healthcare costs; Reduced productivity; Disease outbreaks.**",
+      "**6. IMPACT OF UNSAFE FOOD ON PUBLIC HEALTH — ECONOMIC EFFECTS: Food wastage; Loss of income; Burden on healthcare systems.**",
+      "**7. FOOD SAFETY REGULATIONS AND STANDARDS (continued on Page 8).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-8",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 8",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 8",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Food safety regulations and standards (meaning, importance, regulatory activities, WHO & FAO), plus start of Module 3: Personal Hygiene in Food Handling.",
+    "notes": [
+      "**7. FOOD SAFETY REGULATIONS AND STANDARDS — MEANING: Food regulations are laws and guidelines established to ensure food safety.**",
+      "**IMPORTANCE: Protect consumers; Maintain food quality; Prevent food fraud; Promote public health.**",
+      "**REGULATORY ACTIVITIES: Food inspection; Licensing of food businesses; Monitoring food production; Enforcement of hygiene standards.**",
+      "**INTERNATIONAL STANDARDS ORGANIZATIONS: World Health Organization; Food and Agriculture Organization.**",
+      "**MODULE 3: PERSONAL HYGIENE IN FOOD HANDLING**",
+      "**1. MEANING AND IMPORTANCE OF PERSONAL HYGIENE — MEANING: Personal hygiene refers to practices that maintain cleanliness and health of the body.**",
+      "**IMPORTANCE: Prevents food contamination; Protects consumers; Reduces spread of diseases; Promotes professional food handling.**",
+      "**2. HAND WASHING TECHNIQUES AND PRACTICES — PROPER HAND WASHING STEPS (continued on Page 9).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-9",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 9",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 9",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Proper hand washing steps and when to wash hands, cleanliness of body, hair, nails, and clothing, and use of protective clothing and equipment.",
+    "notes": [
+      "**2. HAND WASHING TECHNIQUES AND PRACTICES — PROPER HAND WASHING STEPS: 1. Wet hands with clean water; 2. Apply soap; 3. Rub hands thoroughly; 4. Clean between fingers and under nails; 5. Rinse properly; 6. Dry with a clean towel.**",
+      "**WHEN TO WASH HANDS: Before handling food; After using the toilet; After touching raw food; After coughing or sneezing; After handling waste.**",
+      "**3. CLEANLINESS OF BODY, HAIR, NAILS, AND CLOTHING — BODY CLEANLINESS: Daily bathing; Clean skin.**",
+      "**HAIR HYGIENE: Keep hair covered; Wash hair regularly.**",
+      "**NAIL HYGIENE: Keep nails short and clean; Avoid nail polish during food handling.**",
+      "**CLOTHING: Wear clean uniforms or aprons; Change dirty clothing regularly.**",
+      "**4. USE OF PROTECTIVE CLOTHING AND EQUIPMENT — PROTECTIVE ITEMS: Aprons; Hairnets; Gloves; Face masks.**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-10",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 10",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 10",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Protective clothing (safety shoes and importance), health screening for food handlers, unhygienic habits that contaminate food, and start of personal hygiene responsibilities.",
+    "notes": [
+      "**4. USE OF PROTECTIVE CLOTHING AND EQUIPMENT (CONTINUED): Safety shoes.**",
+      "**4. USE OF PROTECTIVE CLOTHING AND EQUIPMENT — IMPORTANCE: Prevent contamination; Protect food handlers; Maintain hygiene standards.**",
+      "**5. HEALTH SCREENING FOR FOOD HANDLERS — MEANING: Health screening involves medical examination of food handlers to detect diseases.**",
+      "**5. HEALTH SCREENING FOR FOOD HANDLERS — IMPORTANCE: Prevents spread of infections; Protects public health; Identifies sick workers.**",
+      "**5. HEALTH SCREENING FOR FOOD HANDLERS — COMMON CHECKS: Skin infections; Typhoid testing; General medical examination.**",
+      "**6. HABITS THAT CONTAMINATE FOOD — UNHYGIENIC HABITS: Sneezing near food; Touching food with dirty hands; Smoking while cooking; Spitting in food areas; Eating during food preparation.**",
+      "**6. HABITS THAT CONTAMINATE FOOD — EFFECTS: Spread of germs; Food poisoning; Disease outbreaks.**",
+      "**7. PERSONAL HYGIENE RESPONSIBILITIES IN FOOD PREPARATION (continued on Page 11).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-11",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 11",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 11",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Personal hygiene responsibilities in food preparation, plus start of Module 4: Food Contamination and Spoilage (meaning, types, sources, and cross-contamination).",
+    "notes": [
+      "**7. PERSONAL HYGIENE RESPONSIBILITIES IN FOOD PREPARATION — RESPONSIBILITIES: Maintain cleanliness; Follow food safety rules; Report illnesses immediately; Wear protective clothing; Practice regular hand washing.**",
+      "**MODULE 4: FOOD CONTAMINATION AND SPOILAGE**",
+      "**1. MEANING OF FOOD CONTAMINATION — DEFINITION: Food contamination occurs when harmful substances or microorganisms enter food and make it unsafe.**",
+      "**1. MEANING OF FOOD CONTAMINATION — TYPES: Biological contamination; Chemical contamination; Physical contamination.**",
+      "**2. SOURCES OF FOOD CONTAMINATION — MAIN SOURCES: Humans; Animals and pests; Water and air; Dirty utensils; Raw foods.**",
+      "**3. CROSS-CONTAMINATION IN FOOD PREPARATION — MEANING: Cross-contamination is the transfer of harmful microorganisms from one food or surface to another.**",
+      "**3. CROSS-CONTAMINATION IN FOOD PREPARATION — CAUSES (continued on Page 12).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-12",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 12",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 12",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Cross-contamination causes and prevention, food spoilage and preservation methods, signs of spoiled food, and start of microorganisms involved in spoilage.",
+    "notes": [
+      "**3. CROSS-CONTAMINATION IN FOOD PREPARATION — CAUSES (CONTINUED): Using the same knife for raw and cooked food; Dirty cutting boards; Improper storage.**",
+      "**3. CROSS-CONTAMINATION IN FOOD PREPARATION — PREVENTION: Separate raw and cooked foods; Clean utensils properly; Wash hands frequently.**",
+      "**4. FOOD SPOILAGE AND PRESERVATION — FOOD SPOILAGE: Refers to deterioration in food quality, making it unfit for consumption.**",
+      "**4. FOOD SPOILAGE AND PRESERVATION — CAUSES: Microorganisms; Poor storage; Moisture and heat.**",
+      "**4. FOOD SPOILAGE AND PRESERVATION — PRESERVATION METHODS: Refrigeration; Drying; Salting; Smoking; Canning.**",
+      "**5. SIGNS OF SPOILED FOOD — COMMON SIGNS: Bad smell; Mold growth; Color change; Slimy texture; Swollen containers.**",
+      "**6. MICROORGANISMS INVOLVED IN FOOD SPOILAGE — TYPES: Bacteria (continued on Page 13).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-13",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 13",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 13",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining spoilage microorganisms, conditions favoring growth, prevention of food contamination and spoilage, and start of Module 5: Microorganisms and Food Hygiene.",
+    "notes": [
+      "**6. MICROORGANISMS INVOLVED IN FOOD SPOILAGE — TYPES (CONTINUED): Yeasts; Molds.**",
+      "**6. MICROORGANISMS INVOLVED IN FOOD SPOILAGE — CONDITIONS FAVORING GROWTH: Warm temperatures; Moisture; Dirty environments.**",
+      "**7. PREVENTION OF FOOD CONTAMINATION AND SPOILAGE — PREVENTIVE MEASURES: Proper storage; Refrigeration; Good sanitation; Proper cooking; Safe packaging; Pest control.**",
+      "**MODULE 5: MICROORGANISMS AND FOOD HYGIENE**",
+      "**1. INTRODUCTION TO MICROORGANISMS — MEANING OF MICROORGANISMS: Microorganisms are tiny living organisms that are too small to be seen with the naked eye and can only be viewed with a microscope.**",
+      "**1. INTRODUCTION TO MICROORGANISMS — CHARACTERISTICS: Very small in size; Found everywhere in the environment; Some are beneficial while others are harmful; Grow rapidly under favorable conditions.**",
+      "**1. INTRODUCTION TO MICROORGANISMS — COMMON PLACES WHERE MICROORGANISMS ARE FOUND: Air; Water (continued on Page 14).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-14",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 14",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 14",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining locations of microorganisms, importance of studying microorganisms in food hygiene, beneficial microorganisms and their uses, and harmful microorganisms.",
+    "notes": [
+      "**1. COMMON PLACES WHERE MICROORGANISMS ARE FOUND (CONTINUED): Soil; Human body; Food and kitchen surfaces; Animals and insects.**",
+      "**1. IMPORTANCE OF STUDYING MICROORGANISMS IN FOOD HYGIENE: Helps prevent food contamination; Assists in controlling foodborne diseases; Improves food preservation methods; Promotes safe food handling practices.**",
+      "**2. BENEFICIAL AND HARMFUL MICROORGANISMS — BENEFICIAL MICROORGANISMS: Microorganisms that are useful to humans and the environment.**",
+      "**2. BENEFICIAL MICROORGANISMS — IMPORTANCE: Used in food production; Help in digestion; Improve soil fertility; Used in medicine production.**",
+      "**2. BENEFICIAL MICROORGANISMS — EXAMPLES AND USES: Yeast -> Bread making; Lactobacillus -> Yogurt and cheese production; Certain fungi -> Production of antibiotics; Bacteria in soil -> Decomposition and soil improvement.**",
+      "**2. BENEFICIAL AND HARMFUL MICROORGANISMS — HARMFUL MICROORGANISMS: Microorganisms that cause diseases and food spoilage.**",
+      "**2. HARMFUL MICROORGANISMS — HARMFUL EFFECTS: Cause food poisoning; Spoil food; Produce toxins (continued on Page 15).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-15",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 15",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 15",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Additional harmful effects and examples of microorganisms, plus Bacteria, Viruses, Fungi, and Parasites (starting with Bacteria and introduction to Viruses).",
+    "notes": [
+      "**2. HARMFUL MICROORGANISMS — HARMFUL EFFECTS (CONTINUED): Cause infections and diseases.**",
+      "**2. HARMFUL MICROORGANISMS — EXAMPLES: Salmonella -> Food poisoning; Vibrio cholerae -> Cholera; E. coli -> Severe diarrhea; Staphylococcus aureus -> Food intoxication.**",
+      "**3. BACTERIA, VIRUSES, FUNGI, AND PARASITES — A. BACTERIA — MEANING: Single-celled microorganisms that multiply rapidly.**",
+      "**3.A. BACTERIA — CHARACTERISTICS: Found in soil, water, food, and the human body; Some are useful while others are dangerous; Grow quickly in warm conditions.**",
+      "**3.A. BACTERIA — HARMFUL BACTERIA IN FOOD: Salmonella; E. coli; Clostridium botulinum; Staphylococcus aureus.**",
+      "**3.A. BACTERIA — DISEASES CAUSED BY BACTERIA: Typhoid fever; Cholera; Food poisoning; Dysentery.**",
+      "**3.B. VIRUSES — MEANING (continued on Page 16).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-16",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 16",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 16",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Viruses (meaning, characteristics, foodborne examples, diseases), Fungi (meaning, characteristics, examples, harmful effects), and introduction to Parasites.",
+    "notes": [
+      "**3.B. VIRUSES — MEANING: Very tiny infectious agents that require living cells to multiply.**",
+      "**3.B. VIRUSES — CHARACTERISTICS: Smaller than bacteria; Spread through contaminated food and water; Cannot multiply in food but survive in it.**",
+      "**3.B. VIRUSES — EXAMPLES OF FOODBORNE VIRUSES: Hepatitis A virus; Norovirus.**",
+      "**3.B. VIRUSES — DISEASES CAUSED: Hepatitis; Gastroenteritis.**",
+      "**3.C. FUNGI — MEANING: Include molds and yeasts that grow on food.**",
+      "**3.C. FUNGI — CHARACTERISTICS: Grow well in moist conditions; Cause food spoilage; Some are useful in food production.**",
+      "**3.C. FUNGI — EXAMPLES: Yeast used in baking; Mold growing on bread.**",
+      "**3.C. FUNGI — HARMFUL EFFECTS: Food spoilage; Production of toxins called mycotoxins.**",
+      "**3.D. PARASITES — MEANING (continued on Page 17).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-17",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 17",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 17",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Parasites (meaning, sources, examples, diseases caused) and growth conditions for microorganisms (warm temperature danger zone, moisture, food supply, time, and oxygen).",
+    "notes": [
+      "**3.D. PARASITES — MEANING: Organisms that live on or inside another organism and depend on it for survival.**",
+      "**3.D. PARASITES — SOURCES: Contaminated food; Dirty water; Undercooked meat.**",
+      "**3.D. PARASITES — EXAMPLES: Tapeworms; Roundworms; Giardia.**",
+      "**3.D. PARASITES — DISEASES CAUSED: Intestinal infections; Diarrhea; Malnutrition.**",
+      "**4. GROWTH CONDITIONS FOR MICROORGANISMS: Microorganisms grow rapidly when conditions are favorable.**",
+      "**4. GROWTH CONDITIONS FOR MICROORGANISMS — 1. WARM TEMPERATURE: Most microorganisms grow best between 5°C and 60°C; This range is called the \"danger zone.\"**",
+      "**4. GROWTH CONDITIONS FOR MICROORGANISMS — 2. MOISTURE: Water supports microbial growth.**",
+      "**4. GROWTH CONDITIONS FOR MICROORGANISMS — 3. FOOD SUPPLY: Microorganisms grow well in foods rich in nutrients.**",
+      "**4. GROWTH CONDITIONS FOR MICROORGANISMS — 4. TIME: The longer food stays exposed, the greater microbial growth.**",
+      "**4. GROWTH CONDITIONS FOR MICROORGANISMS — 5. OXYGEN (continued on Page 18).**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-18",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 18",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 18",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Oxygen and suitable pH conditions, plus methods of controlling microbial growth (proper hand washing, thorough cooking, refrigeration, freezing, drying, preservatives, cleaning/sanitizing, and safe storage).",
+    "notes": [
+      "**4. GROWTH CONDITIONS FOR MICROORGANISMS — 5. OXYGEN (CONTINUED): Some microorganisms require oxygen while others grow without it.**",
+      "**4. GROWTH CONDITIONS FOR MICROORGANISMS — 6. SUITABLE PH: Many microorganisms prefer slightly acidic or neutral conditions.**",
+      "**5. METHODS OF CONTROLLING MICROBIAL GROWTH — A. PROPER HAND WASHING: Removes germs from hands; Prevents contamination.**",
+      "**5. METHODS OF CONTROLLING MICROBIAL GROWTH — B. COOKING FOOD THOROUGHLY: Heat destroys harmful microorganisms.**",
+      "**5. METHODS OF CONTROLLING MICROBIAL GROWTH — C. REFRIGERATION: Slows microbial growth.**",
+      "**5. METHODS OF CONTROLLING MICROBIAL GROWTH — D. FREEZING: Prevents growth of many microorganisms.**",
+      "**5. METHODS OF CONTROLLING MICROBIAL GROWTH — E. DRYING: Removes moisture needed for growth.**",
+      "**5. METHODS OF CONTROLLING MICROBIAL GROWTH — F. USE OF PRESERVATIVES: Salt, sugar, and vinegar help preserve food.**",
+      "**5. METHODS OF CONTROLLING MICROBIAL GROWTH — G. CLEANING AND SANITIZING: Proper cleaning reduces contamination.**",
+      "**5. METHODS OF CONTROLLING MICROBIAL GROWTH — H. SAFE STORAGE PRACTICES: Proper covering and storage protect food from germs.**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-19",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 19",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 19",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Food poisoning organisms (sources and effects), symptoms and prevention of food poisoning, and meaning of temperature control.",
+    "notes": [
+      "**6. FOOD POISONING ORGANISMS AND THEIR EFFECTS — MEANING OF FOOD POISONING: Illness caused by eating contaminated food.**",
+      "**6. FOOD POISONING ORGANISMS AND THEIR EFFECTS — COMMON ORGANISMS, SOURCES & EFFECTS: Salmonella (Source: Raw eggs, poultry; Effects: Diarrhea, fever); Staphylococcus aureus (Source: Human skin, nose; Effects: Vomiting, stomach pain); Clostridium botulinum (Source: Canned foods; Effects: Paralysis); E. coli (Source: Contaminated meat/water; Effects: Severe diarrhea); Vibrio cholerae (Source: Contaminated water; Effects: Cholera).**",
+      "**6. FOOD POISONING ORGANISMS AND THEIR EFFECTS — SYMPTOMS: Nausea; Vomiting; Diarrhea; Abdominal pain; Fever; Weakness.**",
+      "**6. FOOD POISONING ORGANISMS AND THEIR EFFECTS — PREVENTION: Cook food properly; Wash hands regularly; Store food safely; Avoid contaminated water; Keep utensils clean.**",
+      "**7. IMPORTANCE OF TEMPERATURE CONTROL — MEANING OF TEMPERATURE CONTROL: Refers to maintaining safe temperatures during food storage, cooking, and serving.**"
+    ]
+  },
+  {
+    "id": "FH-PAGE-20",
+    "moduleName": "FOOD AND HYGIENE",
+    "moduleNumber": "Page 20",
+    "title": "INTRODUCTION TO FOOD AND HYGIENE — PAGE 20",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Importance of temperature control, safe temperature practices (cold foods, hot foods, cooking temperatures, reheating), the food danger zone (5°C to 60°C), and importance of avoiding the danger zone.",
+    "notes": [
+      "**7. IMPORTANCE OF TEMPERATURE CONTROL — IMPORTANCE: Prevents growth of harmful microorganisms; Maintains food quality; Reduces food spoilage; Prevents food poisoning.**",
+      "**SAFE TEMPERATURE PRACTICES — COLD FOODS: Keep refrigerated foods below 5°C.**",
+      "**SAFE TEMPERATURE PRACTICES — HOT FOODS: Keep cooked foods above 60°C.**",
+      "**SAFE TEMPERATURE PRACTICES — COOKING TEMPERATURES: Cook meat, fish, and poultry thoroughly.**",
+      "**SAFE TEMPERATURE PRACTICES — REHEATING: Reheat food properly before serving.**",
+      "**THE FOOD DANGER ZONE: Microorganisms grow rapidly between 5°C and 60°C (5°C ≤ T ≤ 60°C).**",
+      "**IMPORTANCE OF AVOIDING THE DANGER ZONE: Prevents rapid bacterial multiplication; Reduces risk of foodborne diseases; Keeps food safe for consumption.**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-1",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 1",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 1",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Definition and meaning of immunology, key areas and importance of immunology, and definition and objectives of public health immunology.",
+    "notes": [
+      "**MODULE 1: INTRODUCTION TO IMMUNOLOGY AND PUBLIC HEALTH**",
+      "**1. DEFINITION AND MEANING OF IMMUNOLOGY: Immunology is the branch of biomedical science that studies the immune system and how the body protects itself against diseases and harmful substances. It focuses on the body's defense mechanisms against infections caused by microorganisms such as bacteria, viruses, fungi, and parasites.**",
+      "**1. KEY AREAS OF IMMUNOLOGY: Immune system structure and function; Body defense mechanisms; Disease resistance; Vaccination and immunity; Allergies and autoimmune diseases.**",
+      "**1. IMPORTANCE OF IMMUNOLOGY: Helps in preventing infectious diseases; Supports vaccine development; Assists in diagnosis of diseases; Improves treatment of immune disorders; Promotes public health interventions.**",
+      "**2. DEFINITION OF PUBLIC HEALTH IMMUNOLOGY: Public health immunology is the application of immunological principles to protect and improve the health of populations through disease prevention, immunization programs, surveillance, and health promotion strategies. It combines immunology with public health practices to reduce the spread of communicable diseases and improve community immunity.**",
+      "**2. OBJECTIVES OF PUBLIC HEALTH IMMUNOLOGY: Prevention of infectious diseases; Promotion of vaccination programs; Control of epidemics and pandemics; Protection of vulnerable populations; Strengthening community immunity.**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-2",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 2",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 2",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Historical development of immunology (early developments, major contributors, modern immunology) and relationship between immunology and public health (areas and public health applications).",
+    "notes": [
+      "**3. HISTORICAL DEVELOPMENT OF IMMUNOLOGY — EARLY DEVELOPMENTS: Ancient observations showed that survivors of certain diseases became resistant to reinfection; In China and India, early forms of inoculation were practiced against smallpox.**",
+      "**3. HISTORICAL DEVELOPMENT OF IMMUNOLOGY — MAJOR CONTRIBUTORS: Edward Jenner developed the first smallpox vaccine in 1796; Louis Pasteur advanced vaccine development for rabies and anthrax; Robert Koch contributed to germ theory; Elie Metchnikoff discovered phagocytosis.**",
+      "**3. HISTORICAL DEVELOPMENT OF IMMUNOLOGY — MODERN IMMUNOLOGY: Includes vaccine technology, molecular immunology, immunotherapy, genetic engineering, and public health vaccination campaigns.**",
+      "**4. RELATIONSHIP BETWEEN IMMUNOLOGY AND PUBLIC HEALTH: Immunology and public health are closely related because immunity plays a major role in disease prevention and control.**",
+      "**4. AREAS OF RELATIONSHIP: Immunization programs reduce disease outbreaks; Surveillance systems monitor immune-related diseases; Public health policies support vaccination campaigns; Community immunity protects populations from epidemics.**",
+      "**4. PUBLIC HEALTH APPLICATIONS: Expanded Programe on Immunization (EPI); Disease outbreak control; Maternal and child health programs; Pandemic preparedness.**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-3",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 3",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 3",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Importance and examples of immunology in disease prevention, basic concepts of immunity (components and key terms), and introduction to innate and acquired immunity.",
+    "notes": [
+      "**5. IMPORTANCE OF IMMUNOLOGY IN DISEASE PREVENTION — IMPORTANCE: Prevents infectious diseases through vaccination; Reduces morbidity and mortality; Helps control epidemics; Promotes herd immunity; Supports early disease diagnosis; Improves public health planning.**",
+      "**5. IMPORTANCE OF IMMUNOLOGY IN DISEASE PREVENTION — EXAMPLES OF DISEASES PREVENTED THROUGH IMMUNOLOGY AND VACCINATION: Measles; Polio; Tetanus; Tuberculosis; Hepatitis B.**",
+      "**6. BASIC CONCEPTS OF IMMUNITY: Immunity refers to the body's ability to resist or fight infections and harmful substances.**",
+      "**6. COMPONENTS OF IMMUNITY: Recognition of foreign substances; Defense against pathogens; Destruction of harmful organisms; Memory against future infections.**",
+      "**6. IMPORTANT TERMS: Antigen — A substance that triggers an immune response; Antibody — A protective protein produced by the immune system; Pathogen — A disease-causing organism; Immune response — The body's reaction to infection.**",
+      "**7. TYPES OF IMMUNITY: INNATE AND ACQUIRED — INNATE IMMUNITY: The natural protection present at birth (continued on Page 4).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-4",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 4",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 4",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Innate immunity characteristics and examples, acquired (adaptive) immunity characteristics and types (active and passive), and start of the role of the immune system in health promotion.",
+    "notes": [
+      "**7. INNATE IMMUNITY — CHARACTERISTICS: Non-specific; Immediate response; No immune memory.**",
+      "**7. INNATE IMMUNITY — EXAMPLES: Skin barrier; Tears and saliva; Stomach acid; White blood cells.**",
+      "**7. ACQUIRED (ADAPTIVE) IMMUNITY: Develops after exposure to pathogens or vaccines. CHARACTERISTICS: Specific response; Has immune memory; Stronger upon repeated exposure.**",
+      "**7. ACQUIRED IMMUNITY — TYPES: Active Immunity — Produced by the body after infection or vaccination; Passive Immunity — Received from another source such as maternal antibodies or antibody injections.**",
+      "**8. ROLE OF THE IMMUNE SYSTEM IN HEALTH PROMOTION: The immune system contributes to maintaining health and preventing diseases. ROLES: Protects against infections; Removes harmful substances; Supports recovery from illness; Prevents spread of disease (continued on Page 5).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-5",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 5",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 5",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining immune system roles and public health importance, plus start of Module 2: Structure and functions of the immune system, primary lymphoid organs, and secondary lymphoid organs.",
+    "notes": [
+      "**8. ROLE OF THE IMMUNE SYSTEM IN HEALTH PROMOTION — ROLES (CONTINUED): Enhances vaccine effectiveness.**",
+      "**8. PUBLIC HEALTH IMPORTANCE: Improves community health; Reduces healthcare burden; Promotes healthy living; Supports disease surveillance programs.**",
+      "**MODULE 2: CELLS AND ORGANS OF THE IMMUNE SYSTEM**",
+      "**1. STRUCTURE AND FUNCTIONS OF THE IMMUNE SYSTEM: A network of cells, tissues, organs, and chemicals that defend the body against infections. FUNCTIONS: Detects pathogens; Destroys harmful organisms; Produces antibodies; Creates immune memory; Maintains body protection.**",
+      "**2. PRIMARY LYMPHOID ORGANS: Where immune cells develop and mature. Bone Marrow — Produces blood cells and is the site of B-cell maturation; Thymus — Site of T-cell maturation and important in childhood immunity.**",
+      "**3. SECONDARY LYMPHOID ORGANS: Help activate immune responses (examples and functions continued on Page 6).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-6",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 6",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 6",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Secondary lymphoid organs (examples and functions), white blood cells and their types/functions, and lymphocytes (B-cells).",
+    "notes": [
+      "**3. SECONDARY LYMPHOID ORGANS — EXAMPLES: Lymph nodes; Spleen; Tonsils; Peyer's patches.**",
+      "**3. SECONDARY LYMPHOID ORGANS — FUNCTIONS: Filter pathogens; Trap foreign substances; Activate lymphocytes.**",
+      "**4. WHITE BLOOD CELLS AND THEIR FUNCTIONS: Protect the body against infections. TYPES AND FUNCTIONS: Neutrophils — Destroy bacteria through phagocytosis; Lymphocytes — Produce immune responses; Monocytes — Become macrophages; Eosinophil's — Fight parasites; Basophils — Release histamine during allergic reactions.**",
+      "**5. LYMPHOCYTES: B-CELLS AND T-CELLS — B-CELLS: Produce antibodies; Responsible for humoral immunity.**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-7",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 7",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 7",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "T-cells (helper, cytotoxic, regulatory), antigen-presenting cells (APCs), and cytokines and chemical mediators.",
+    "notes": [
+      "**5. LYMPHOCYTES: B-CELLS AND T-CELLS (CONTINUED) — T-CELLS: Helper T-cells — Coordinate immune responses; Cytotoxic T-cells — Destroy infected cells; Regulatory T-cells — Prevent excessive immune reactions.**",
+      "**6. ANTIGEN-PRESENTING CELLS (APCS): APCs process and present antigens to lymphocytes. EXAMPLES: Macrophages; Dendritic cells; B-cells. FUNCTIONS: Detect pathogens; Activate T-cells; Initiate immune responses.**",
+      "**7. CYTOKINES AND CHEMICAL MEDIATORS: Cytokines are signaling proteins that regulate immunity. TYPES: Interleukins; Interferons; Tumor necrosis factors. FUNCTIONS: Cell communication; Inflammation regulation; Activation of immune cells.**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-8",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 8",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 8",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Immune communication mechanisms (cytokine signaling, antigen presentation, cell-to-cell interaction and importance), plus Module 3: Innate immunity characteristics and physical/chemical barriers.",
+    "notes": [
+      "**8. IMMUNE COMMUNICATION MECHANISMS: Immune cells communicate through chemical signals. MECHANISMS: Cytokine signaling; Antigen presentation; Cell-to-cell interaction.**",
+      "**8. IMMUNE COMMUNICATION MECHANISMS — IMPORTANCE: Coordinates immune defense; Regulates inflammation; Prevents excessive immune responses.**",
+      "**MODULE 3: INNATE AND ADAPTIVE IMMUNITY**",
+      "**1. CHARACTERISTICS OF INNATE IMMUNITY: The body's first line of defense. FEATURES: Rapid response; Non-specific protection; Present at birth; No immune memory.**",
+      "**2. PHYSICAL AND CHEMICAL BARRIERS — PHYSICAL BARRIERS: Skin; Mucous membranes; Nasal hairs.**",
+      "**2. PHYSICAL AND CHEMICAL BARRIERS — CHEMICAL BARRIERS: Stomach acid; Tears; Saliva; Lysozyme enzymes.**",
+      "**3. INFLAMMATORY RESPONSE (continued on Page 9).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-9",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 9",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 9",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Inflammatory response (signs and functions), phagocytosis (phagocytic cells and steps), fever and immune defense (benefits), and introduction to adaptive immunity.",
+    "notes": [
+      "**3. INFLAMMATORY RESPONSE: The body's reaction to injury or infection. SIGNS OF INFLAMMATION: Redness; Heat; Swelling; Pain. FUNCTIONS: Destroys pathogens; Removes damaged tissue; Promotes healing.**",
+      "**4. PHAGOCYTOSIS: The process by which immune cells engulf and destroy pathogens. PHAGOCYTIC CELLS: Neutrophils; Macrophages. STEPS: 1. Recognition; 2. Engulfment; 3. Digestion; 4. Removal of waste.**",
+      "**5. FEVER AND IMMUNE DEFENSE: An increase in body temperature during infection. BENEFITS: Slows pathogen growth; Enhances immune activity; Improves recovery.**",
+      "**6. ADAPTIVE IMMUNITY: Develops after exposure to antigens. FEATURES (continued on later pages).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-10",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 10",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 10",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Adaptive immunity features, humoral and cell-mediated immunity, immune memory, and start of Module 4: Antigens, Antibodies, and Immune Responses.",
+    "notes": [
+      "**6. ADAPTIVE IMMUNITY — FEATURES (CONTINUED): Specific response; Immune memory; Long-lasting protection.**",
+      "**7. HUMORAL IMMUNITY: Involves antibodies produced by B-cells. FUNCTIONS: Neutralizes toxins; Prevents infection; Activates complement system.**",
+      "**8. CELL-MEDIATED IMMUNITY: Involves T-cells. FUNCTIONS: Destroys infected cells; Protects against viruses; Supports immune regulation.**",
+      "**9. IMMUNE MEMORY AND PROTECTION: Enables the body to respond rapidly upon re-exposure to pathogens. IMPORTANCE: Basis of vaccination; Long-term disease protection; Faster secondary response.**",
+      "**MODULE 4: ANTIGENS, ANTIBODIES, AND IMMUNE RESPONSES**",
+      "**1. DEFINITION AND PROPERTIES OF ANTIGENS: Antigens are substances that stimulate immune responses. PROPERTIES: Foreign to the body (continued on Page 11).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-11",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 11",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 11",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining antigen properties and examples, immunoglobulins and antibody classes, antigen-antibody reactions, and start of primary and secondary immune responses.",
+    "notes": [
+      "**1. DEFINITION AND PROPERTIES OF ANTIGENS — PROPERTIES (CONTINUED): Stimulate antibody production; Specific in action.**",
+      "**1. DEFINITION AND PROPERTIES OF ANTIGENS — EXAMPLES: Bacteria; Viruses; Toxins; Pollen.**",
+      "**2. IMMUNOGLOBULINS AND ANTIBODY CLASSES: Antibodies are proteins produced by B-cells. CLASSES OF IMMUNOGLOBULINS: IgG; IgA; IgM; IgE; IgD. FUNCTIONS: Neutralize pathogens; Activate complement; Provide immunity.**",
+      "**3. ANTIGEN-ANTIBODY REACTIONS: Occur when antibodies bind to antigens. TYPES: Agglutination; Precipitation; Neutralization. IMPORTANCE: Disease diagnosis; Immune protection.**",
+      "**4. PRIMARY AND SECONDARY IMMUNE RESPONSES — PRIMARY RESPONSE (continued on Page 12).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-12",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 12",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 12",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Primary and secondary immune responses, hypersensitivity reactions, complement system, immune tolerance, and laboratory applications of antigen-antibody reactions.",
+    "notes": [
+      "**4. PRIMARY RESPONSE (CONTINUED): Occurs during first exposure; Slow antibody production.**",
+      "**4. SECONDARY RESPONSE: Faster and stronger; Due to immune memory.**",
+      "**5. HYPERSENSITIVITY REACTIONS: Excessive immune responses. TYPES: Type I: Allergy; Type II: Cytotoxic; Type III: Immune complex; Type IV: Delayed hypersensitivity.**",
+      "**6. COMPLEMENT SYSTEM: Consists of plasma proteins that assist immunity. FUNCTIONS: Destroy pathogens; Enhance inflammation; Support phagocytosis.**",
+      "**7. IMMUNE TOLERANCE: Prevents the immune system from attacking the body's own tissues. IMPORTANCE: Prevents autoimmune diseases; Maintains immune balance.**",
+      "**8. LABORATORY APPLICATIONS OF ANTIGEN-ANTIBODY REACTIONS — APPLICATIONS: Blood grouping; Diagnosis of infections; HIV testing; Pregnancy testing (continued on Page 13).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-13",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 13",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 13",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining laboratory applications and common laboratory tests, plus Module 5: Vaccines and Immunization (definitions, importance, and vaccine-preventable diseases).",
+    "notes": [
+      "**8. LABORATORY APPLICATIONS OF ANTIGEN-ANTIBODY REACTIONS — APPLICATIONS (CONTINUED): Vaccine evaluation.**",
+      "**8. COMMON LABORATORY TESTS: ELISA; Agglutination tests; Rapid diagnostic tests; Immunofluorescence techniques.**",
+      "**MODULE 5: VACCINES AND IMMUNIZATION**",
+      "**1. DEFINITION AND IMPORTANCE OF VACCINES — DEFINITION OF VACCINES: Biological preparations that stimulate the immune system to develop protection against specific diseases. They contain weakened, killed, or parts of microorganisms that trigger immune responses without causing the actual disease.**",
+      "**1. DEFINITION OF IMMUNIZATION: The process by which a person becomes protected against a disease through vaccination.**",
+      "**1. IMPORTANCE OF VACCINES: Among the most effective public health interventions for preventing infectious diseases. IMPORTANCE: Prevent infectious diseases; Reduce illness and death; Control epidemics and pandemics; Protect vulnerable populations; Promote child survival; Reduce healthcare costs; Improve life expectancy; Support global health security.**",
+      "**1. DISEASES PREVENTED BY VACCINES: Measles; Polio; Tuberculosis (continued on Page 14).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-14",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 14",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 14",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Additional vaccine-preventable diseases, history of vaccination (early practices, Jenner, Pasteur, global progress), and start of types of vaccines (live attenuated).",
+    "notes": [
+      "**1. DISEASES PREVENTED BY VACCINES (CONTINUED): Tetanus; Diphtheria; Hepatitis B; Yellow fever; COVID-19.**",
+      "**2. HISTORY OF VACCINATION — EARLY VACCINATION PRACTICES: Ancient civilizations practiced forms of inoculation against smallpox in Asia and Africa.**",
+      "**2. MAJOR HISTORICAL DEVELOPMENTS — EDWARD JENNER: Developed the first smallpox vaccine in 1796 using cowpox material; Known as the \"Father of Immunology.\"**",
+      "**2. MAJOR HISTORICAL DEVELOPMENTS — LOUIS PASTEUR: Developed vaccines for rabies and anthrax; Introduced the concept of attenuation.**",
+      "**2. GLOBAL PROGRESS: Expansion of childhood vaccination programs; Eradication of smallpox; Near-eradication of polio; Development of modern recombinant vaccines.**",
+      "**3. TYPES OF VACCINES: Classified according to how they are prepared. 1. LIVE ATTENUATED VACCINES: Contain weakened organisms. EXAMPLES: Measles vaccine; BCG vaccine; Oral polio vaccine (OPV) (advantages and disadvantages continued on Page 15).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-15",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 15",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 15",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Live attenuated vaccine pros/cons, inactivated (killed) vaccines, toxoid vaccines, subunit and conjugate vaccines, and start of mRNA vaccines.",
+    "notes": [
+      "**3.1. LIVE ATTENUATED VACCINES — ADVANTAGES: Strong long-term immunity. DISADVANTAGES: Not suitable for immunocompromised individuals.**",
+      "**3.2. INACTIVATED (KILLED) VACCINES: Contain killed microorganisms. EXAMPLES: Inactivated polio vaccine (IPV); Rabies vaccine. ADVANTAGES: Safer for immunocompromised persons. DISADVANTAGES: May require booster doses.**",
+      "**3.3. TOXOID VACCINES: Contain inactivated toxins. EXAMPLES: Tetanus toxoid; Diphtheria toxoid.**",
+      "**3.4. SUBUNIT AND CONJUGATE VACCINES: Contain parts of microorganisms. EXAMPLES: Hepatitis B vaccine; Pneumococcal vaccine.**",
+      "**3.5. MRNA VACCINES (continued on Page 16).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-16",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 16",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 16",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "mRNA vaccines, viral vector vaccines, and vaccine production and storage (production steps, cold chain system, storage temperatures, importance of proper storage).",
+    "notes": [
+      "**3.5. MRNA VACCINES (CONTINUED): Use messenger RNA to trigger immune responses. EXAMPLES: Some COVID-19 vaccines.**",
+      "**3.6. VIRAL VECTOR VACCINES: Use harmless viruses to deliver genetic material. EXAMPLES: Ebola vaccine; Some COVID-19 vaccines.**",
+      "**4. VACCINE PRODUCTION AND STORAGE — VACCINE PRODUCTION: Produced through scientific processes involving identification of pathogens, antigen preparation, testing for safety and effectiveness, quality control, and packaging and distribution.**",
+      "**4. VACCINE STORAGE: Vaccines must be stored properly to maintain potency.**",
+      "**4. COLD CHAIN SYSTEM: A temperature-controlled system used for vaccine storage and transportation.**",
+      "**4. RECOMMENDED STORAGE TEMPERATURES: Most vaccines: +2°C to +8°C; Some frozen vaccines: -15°C to -25°C.**",
+      "**4. IMPORTANCE OF PROPER STORAGE: Prevents vaccine damage; Maintains vaccine effectiveness; Reduces wastage.**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-17",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 17",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 17",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Cold chain equipment, national immunization schedules (definition, objectives, common childhood vaccines by age), and start of Expanded Programme on Immunization (EPI).",
+    "notes": [
+      "**4. COLD CHAIN EQUIPMENT: Refrigerators; Freezers; Cold boxes; Vaccine carriers.**",
+      "**5. NATIONAL IMMUNIZATION SCHEDULES — DEFINITION: An official plan that indicates the ages and timing for administering vaccines.**",
+      "**5. OBJECTIVES: Ensure timely vaccination; Protect children and adults; Reduce disease outbreaks.**",
+      "**5. COMMON CHILDHOOD VACCINES: At birth — BCG, OPV, Hepatitis B; 6 weeks — Pentavalent, OPV, PCV, Rotavirus; 10 weeks — Pentavalent, OPV, PCV; 14 weeks — Pentavalent, IPV, PCV; 9 months — Measles, Yellow fever.**",
+      "**6. EXPANDED PROGRAMME ON IMMUNIZATION (EPI) — DEFINITION (continued on Page 18).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-18",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 18",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 18",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Expanded Programme on Immunization (definition, objectives, targeted diseases, components) and herd immunity (definition, how it works, start of importance).",
+    "notes": [
+      "**6. EXPANDED PROGRAMME ON IMMUNIZATION (EPI) — DEFINITION: A global initiative established by the World Health Organization to ensure universal access to vaccines.**",
+      "**6. OBJECTIVES OF EPI: Increase vaccination coverage; Reduce vaccine-preventable diseases; Improve child survival; Strengthen healthcare systems.**",
+      "**6. DISEASES TARGETED BY EPI: Tuberculosis; Polio; Measles; Diphtheria; Pertussis; Tetanus.**",
+      "**6. COMPONENTS OF EPI: Vaccine supply; Cold chain management; Community mobilization; Health worker training; Disease surveillance.**",
+      "**7. HERD IMMUNITY — DEFINITION: Occurs when a large proportion of a population becomes immune to a disease, reducing its spread.**",
+      "**7. HOW HERD IMMUNITY WORKS: When many people are vaccinated, disease transmission decreases, vulnerable individuals are protected, and outbreaks are prevented.**",
+      "**7. IMPORTANCE OF HERD IMMUNITY: Protects infants (continued on Page 19).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-19",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 19",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 19",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining importance of herd immunity, factors affecting herd immunity, vaccine administration techniques (routes), and principles of safe vaccine administration.",
+    "notes": [
+      "**7. IMPORTANCE OF HERD IMMUNITY (CONTINUED): Protects immunocompromised persons; Controls epidemics; Supports disease eradication.**",
+      "**7. FACTORS AFFECTING HERD IMMUNITY: Vaccination coverage; Disease transmissibility; Population movement; Vaccine effectiveness.**",
+      "**8. VACCINE ADMINISTRATION TECHNIQUES — ROUTES OF VACCINE ADMINISTRATION: Intramuscular (IM) — Injected into muscles; Subcutaneous (SC) — Injected under the skin; Intradermal (ID) — Injected into the skin layer; Oral Administration — Given by mouth; Nasal Administration — Given through the nose.**",
+      "**8. PRINCIPLES OF SAFE VACCINE ADMINISTRATION: Correct vaccine selection; Correct dosage; Proper injection technique; Hand hygiene; Use of sterile equipment; Proper disposal of sharps.**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-20",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 20",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 20",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Common injection sites and Adverse Events Following Immunization (AEFI): definition, types (mild, moderate, severe), causes, and start of management.",
+    "notes": [
+      "**8. VACCINE ADMINISTRATION TECHNIQUES — COMMON INJECTION SITES: Deltoid muscle; Vastus lateralis muscle; Upper arm.**",
+      "**9. ADVERSE EVENTS FOLLOWING IMMUNIZATION (AEFI) — DEFINITION: Any medical event that occurs after immunization and may not necessarily be caused by the vaccine.**",
+      "**9. TYPES OF AEFI — MILD REACTIONS: Fever; Pain at injection site; Swelling.**",
+      "**9. TYPES OF AEFI — MODERATE REACTIONS: Persistent crying; High fever.**",
+      "**9. TYPES OF AEFI — SEVERE REACTIONS: Allergic reactions; Anaphylaxis; Seizures.**",
+      "**9. CAUSES OF AEFI: Vaccine reactions; Program errors; Anxiety-related reactions; Coincidental illnesses.**",
+      "**9. MANAGEMENT OF AEFI: Early detection; Proper reporting (continued on Page 21).**"
+    ]
+  },
+  {
+    "id": "IMM-PAGE-21",
+    "moduleName": "IMMUNOLOGY",
+    "moduleNumber": "Page 21",
+    "title": "INTRODUCTION TO IMMUNOLOGY — PAGE 21",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining AEFI management steps and vaccine hesitancy and public education (definition, causes, effects, and public education strategies).",
+    "notes": [
+      "**9. MANAGEMENT OF AEFI (CONTINUED): Emergency treatment; Community reassurance; Investigation and monitoring.**",
+      "**10. VACCINE HESITANCY AND PUBLIC EDUCATION — DEFINITION OF VACCINE HESITANCY: The delay in acceptance or refusal of vaccines despite availability of vaccination services.**",
+      "**10. CAUSES OF VACCINE HESITANCY: Misinformation; Fear of side effects; Religious or cultural beliefs; Lack of trust; Poor access to healthcare.**",
+      "**10. EFFECTS OF VACCINE HESITANCY: Disease outbreaks; Increased mortality; Reduced herd immunity; Public health challenges.**",
+      "**10. PUBLIC EDUCATION STRATEGIES: Community sensitization; Health education campaigns; Use of mass media; School health education; Engagement of community leaders; Counseling by healthcare workers.**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-1",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 1",
+    "title": "INTRODUCTION TO DISASTER AND SAFETY MANAGEMENT — PAGE 1",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Meaning and definition of disaster, meaning and scope of safety management, and introduction to concepts and principles of disaster management.",
+    "notes": [
+      "**INTRODUCTION TO DISASTER AND SAFETY MANAGEMENT**",
+      "**1. MEANING AND DEFINITION OF DISASTER: A disaster is a serious disruption of the functioning of a community or society that causes widespread human, material, economic, or environmental losses which exceed the ability of the affected community to cope using its own resources.**",
+      "**1. KEY POINTS IN THE DEFINITION: Disrupts normal life; Causes loss of life and property; Overwhelms local capacity to respond; Requires external assistance.**",
+      "**1. SIMPLE MEANING: Any event that causes great damage, suffering, and disruption beyond what people can manage on their own.**",
+      "**2. MEANING AND SCOPE OF SAFETY MANAGEMENT — MEANING: Refers to the systematic identification, assessment, and control of hazards in order to prevent accidents, injuries, and losses in workplaces and communities.**",
+      "**2. SCOPE OF SAFETY MANAGEMENT: Covers workplace safety (industrial, construction, offices); Environmental safety; Public health and safety; Fire safety and emergency planning; Occupational health and safety (OHS); Risk assessment and hazard control; Accident prevention and investigation.**",
+      "**3. CONCEPTS AND PRINCIPLES OF DISASTER MANAGEMENT — KEY CONCEPTS (continued on Page 2).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-2",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 2",
+    "title": "INTRODUCTION TO DISASTER AND SAFETY MANAGEMENT — PAGE 2",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Disaster management key concepts and principles, relationship between safety, health, and disaster management, and types of disasters (natural and human-induced).",
+    "notes": [
+      "**3. KEY CONCEPTS: Risk — possibility of harm or loss; Hazard — a dangerous event or condition; Vulnerability — weakness that increases impact; Capacity — strengths and resources to cope; Resilience — ability to recover quickly.**",
+      "**3. PRINCIPLES: Prevention is better than cure; Preparedness saves lives; Community participation is essential; Rapid response reduces damage; Coordination improves effectiveness; Risk reduction must be continuous.**",
+      "**4. RELATIONSHIP BETWEEN SAFETY, HEALTH, AND DISASTER MANAGEMENT: Safety focuses on preventing accidents and harm; Health focuses on physical and mental well-being; Disaster management deals with large-scale emergencies.**",
+      "**4. RELATIONSHIP: Unsafe environments lead to health problems and disasters; Good safety practices reduce disaster risks; Health systems are critical during disasters; Disaster management protects both safety and health.**",
+      "**5. TYPES OF DISASTERS — A. NATURAL DISASTERS (events caused by natural forces): Earthquakes; Floods; Droughts; Hurricanes; Volcanoes.**",
+      "**5. TYPES OF DISASTERS — B. HUMAN-INDUCED (MAN-MADE) DISASTERS (caused by human actions): Wars and conflicts; Fires; Terrorism (continued on Page 3).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-3",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 3",
+    "title": "INTRODUCTION TO DISASTER AND SAFETY MANAGEMENT — PAGE 3",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Additional human-induced, technological, and complex disasters, plus the four phases of the disaster management cycle (mitigation, preparedness, and start of response).",
+    "notes": [
+      "**5.B. HUMAN-INDUCED (MAN-MADE) DISASTERS (CONTINUED): Accidents due to negligence.**",
+      "**5.C. TECHNOLOGICAL DISASTERS (caused by failure of technology or industrial systems): Chemical spills; Nuclear accidents; Building collapses; Gas explosions.**",
+      "**5.D. COMPLEX EMERGENCIES (multi-cause crises involving): Conflict or war; Displacement of people; Breakdown of health and government systems; Food insecurity and humanitarian crises.**",
+      "**6. DISASTER MANAGEMENT CYCLE — FOUR MAIN PHASES:**",
+      "**6.A. MITIGATION (actions taken to reduce the impact of disasters before they happen): Building codes; Flood barriers; Environmental protection.**",
+      "**6.B. PREPAREDNESS (planning and readiness before disasters): Emergency plans; Training and drills; Early warning systems.**",
+      "**6.C. RESPONSE (immediate actions during or after a disaster): Search and rescue; First aid (continued on Page 4).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-4",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 4",
+    "title": "INTRODUCTION TO DISASTER AND SAFETY MANAGEMENT — PAGE 4",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining response actions and recovery phase, history and evolution of disaster management, importance of disaster and safety management, and roles of individuals and government.",
+    "notes": [
+      "**6.C. RESPONSE (CONTINUED): Evacuation; Relief supply distribution.**",
+      "**6.D. RECOVERY (restoring normal life after a disaster): Rebuilding homes and infrastructure; Rehabilitation of victims; Economic recovery.**",
+      "**7. HISTORY AND EVOLUTION OF DISASTER MANAGEMENT: Early focus was mainly on emergency response only; Shifted to preparedness and mitigation after major global disasters; Modern approach emphasizes Disaster Risk Reduction (DRR), community participation, climate change adaptation, and sustainable development integration.**",
+      "**8. IMPORTANCE OF DISASTER AND SAFETY MANAGEMENT: Saves human lives; Reduces property damage; Improves emergency preparedness; Strengthens community resilience; Supports sustainable development; Reduces economic losses; Protects public health and safety.**",
+      "**9. ROLES OF INDIVIDUALS, GOVERNMENT, AND ORGANIZATIONS — INDIVIDUALS: Follow safety guidelines; Participate in preparedness training; Report hazards; Protect family and community.**",
+      "**9. ROLES OF INDIVIDUALS, GOVERNMENT, AND ORGANIZATIONS — GOVERNMENT: Develop policies and laws; Provide emergency services; Coordinate disaster response; Fund recovery programs (organizations continued on Page 5).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-5",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 5",
+    "title": "DISASTER & SAFETY MANAGEMENT — PAGE 5",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Roles of organizations, global and local disaster trends (including West Africa/Sierra Leone context), and start of Module 2: Classification of Disasters and Geological Disasters.",
+    "notes": [
+      "**9. ORGANIZATIONS (NGOS, RED CROSS, UN, ETC.): Provide humanitarian aid; Support emergency response; Offer technical expertise; Assist in rehabilitation.**",
+      "**10. GLOBAL AND LOCAL DISASTER TRENDS — GLOBAL TRENDS: Increasing climate-related disasters; Rising sea levels and flooding; More frequent extreme weather events; Global pandemics (e.g., COVID-19).**",
+      "**10. GLOBAL AND LOCAL DISASTER TRENDS — LOCAL TRENDS (WEST AFRICA/SIERRA LEONE CONTEXT): Flooding in urban areas; Fire outbreaks in markets and homes; Disease outbreaks (cholera, Lassa fever risk); Poor waste management increasing health risks.**",
+      "**MODULE 2: CLASSIFICATION, CAUSES, AND RISK FACTORS OF DISASTERS**",
+      "**1. CLASSIFICATION OF DISASTERS: Classified based on their origin and nature.**",
+      "**2. GEOLOGICAL DISASTERS (movements and changes within the Earth's crust) — A. EARTHQUAKES: Sudden shaking of the ground caused by tectonic plate movement; Can destroy buildings, roads, and infrastructure; May trigger secondary disasters like landslides and tsunamis.**",
+      "**2.B. VOLCANOES (continued on Page 6).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-6",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 6",
+    "title": "DISASTER & SAFETY MANAGEMENT — PAGE 6",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Volcanoes and landslides, hydrological disasters (floods and tsunamis), meteorological disasters (storms, hurricanes, drought), and start of biological disasters.",
+    "notes": [
+      "**2.B. VOLCANOES (CONTINUED): Occur when magma erupts from beneath the Earth's surface; Produces lava, ash, and gases; Can destroy settlements and affect climate temporarily.**",
+      "**2.C. LANDSLIDES: Downward movement of soil, rocks, or debris on slopes; Caused by heavy rainfall, earthquakes, or deforestation; Can block roads and bury communities.**",
+      "**3. HYDROLOGICAL DISASTERS (water movement and distribution) — A. FLOODS: Overflow of water onto normally dry land; Caused by heavy rainfall, poor drainage, or river overflow; Leads to destruction of homes, crops, and infrastructure.**",
+      "**3.B. TSUNAMIS: Giant sea waves caused by underwater earthquakes or volcanic eruptions; Travel at high speed and cause massive coastal destruction.**",
+      "**4. METEOROLOGICAL DISASTERS (weather and climate conditions) — A. STORMS: Strong atmospheric disturbances with heavy wind and rain; Can cause flooding and destruction of property.**",
+      "**4.B. HURRICANES: Powerful tropical storms with very strong winds; Cause coastal flooding, wind damage, and displacement.**",
+      "**4.C. DROUGHT: Long period of little or no rainfall; Leads to water shortage, crop failure, and food insecurity.**",
+      "**5. BIOLOGICAL DISASTERS (continued on Page 7).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-7",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 7",
+    "title": "DISASTER & SAFETY MANAGEMENT — PAGE 7",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Biological disasters (epidemics and pandemics), human-induced disasters (fires, industrial accidents, terrorism, conflicts), and general causes of disasters.",
+    "notes": [
+      "**5. BIOLOGICAL DISASTERS (caused by living organisms or disease outbreaks) — A. EPIDEMICS: Rapid spread of disease within a community or region (Example: cholera outbreak).**",
+      "**5.B. PANDEMICS: Disease spread across multiple countries or globally (Example: COVID-19).**",
+      "**6. HUMAN-INDUCED DISASTERS (caused directly or indirectly by human activities) — A. FIRES: Can result from accidents, negligence, or electrical faults; Common in homes, markets, and industrial areas.**",
+      "**6.B. INDUSTRIAL ACCIDENTS: Chemical leaks, explosions, or factory failures; Often due to poor safety standards.**",
+      "**6.C. TERRORISM: Intentional violence to cause fear and destruction; Targets civilians, infrastructure, and government systems.**",
+      "**6.D. CONFLICTS: Armed wars or civil unrest between groups or nations; Leads to displacement, deaths, and destruction.**",
+      "**7. CAUSES OF DISASTERS: Natural forces (tectonic movement, weather systems); Human negligence and unsafe practices; Poor planning and weak infrastructure; Environmental mismanagement; Rapid population growth.**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-8",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 8",
+    "title": "DISASTER & SAFETY MANAGEMENT — PAGE 8",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Environmental degradation and disaster risk, climate change impacts, urbanization, poverty, and vulnerability, plus risk factors and contributing conditions.",
+    "notes": [
+      "**8. ENVIRONMENTAL DEGRADATION AND DISASTER RISK: Deforestation increases flooding and landslides; Pollution weakens ecosystems; Poor waste disposal blocks drainage systems; Soil erosion reduces land stability.**",
+      "**9. CLIMATE CHANGE AND ITS IMPACT ON DISASTERS: Rising global temperatures; Increased extreme weather events (storms, floods, droughts); Rising sea levels causing coastal flooding; Unpredictable rainfall patterns affecting agriculture.**",
+      "**10. URBANIZATION, POVERTY, AND VULNERABILITY — URBANIZATION: Rapid growth of cities increases pressure on housing and services; Leads to informal settlements in high-risk areas.**",
+      "**10. POVERTY: Poor communities lack resources to prepare or recover; Often live in unsafe environments.**",
+      "**10. VULNERABILITY: People with limited resources, weak infrastructure, or poor health are more affected by disasters.**",
+      "**11. RISK FACTORS AND CONTRIBUTING CONDITIONS: Poor building standards; Weak emergency preparedness systems; Lack of education and awareness; Environmental destruction; Climate variability; Population density in hazard-prone areas; Weak governance and planning systems.**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-9",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 9",
+    "title": "DISASTER RISK REDUCTION (DRR) AND SAFETY PLANNING — PAGE 9",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Meaning and principles of Disaster Risk Reduction (DRR), hazard identification and analysis, and start of vulnerability and capacity assessment.",
+    "notes": [
+      "**DISASTER RISK REDUCTION (DRR) AND SAFETY PLANNING**",
+      "**1. MEANING AND PRINCIPLES OF DISASTER RISK REDUCTION (DRR) — MEANING: Systematic efforts to identify, reduce, and manage disaster risks by minimizing vulnerabilities and strengthening community capacity.**",
+      "**1. PRINCIPLES OF DRR: Risk reduction is a continuous process; Prevention is more effective than response; Communities must be actively involved; Development should not increase risk; Coordination among stakeholders is essential; Science and local knowledge should be combined.**",
+      "**2. HAZARD IDENTIFICATION AND ANALYSIS — MEANING: Recognizing potential dangers that may cause harm.**",
+      "**2. EXAMPLES OF HAZARDS: Flood-prone areas; Fire risks in markets; Disease outbreak zones.**",
+      "**2. ANALYSIS INCLUDES: Frequency of occurrence; Severity of impact; Areas at risk; Triggering factors.**",
+      "**3. VULNERABILITY AND CAPACITY ASSESSMENT — VULNERABILITY (conditions that make people or systems more likely to be affected by disasters): Poverty; Weak housing (continued on later pages).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-10",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 10",
+    "title": "DISASTER RISK REDUCTION (DRR) AND SAFETY PLANNING — PAGE 10",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining vulnerability factors, capacity, risk assessment (with formula concept) and risk mapping, DRR strategies, and prevention and mitigation measures.",
+    "notes": [
+      "**3. VULNERABILITY (CONTINUED): Poor health; Lack of awareness.**",
+      "**3. CAPACITY (strengths and resources that help people cope): Trained personnel; Strong community networks; Emergency supplies; Early warning systems.**",
+      "**4. RISK ASSESSMENT AND RISK MAPPING — RISK ASSESSMENT: Process of evaluating the likelihood and impact of hazards. Formula concept: Risk = Hazard × Vulnerability ÷ Capacity.**",
+      "**4. RISK ASSESSMENT AND RISK MAPPING — RISK MAPPING: Visual representation of high-risk areas; Helps planners and responders allocate resources effectively.**",
+      "**5. DISASTER RISK REDUCTION STRATEGIES: Strengthening building codes; Environmental protection; Public education and awareness; Climate adaptation strategies; Land-use planning.**",
+      "**6. PREVENTION AND MITIGATION MEASURES — PREVENTION (actions taken to avoid disasters completely): Relocating communities from flood zones; Banning unsafe construction.**",
+      "**6. PREVENTION AND MITIGATION MEASURES — MITIGATION (actions that reduce disaster impact) (continued on Page 11).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-11",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 11",
+    "title": "DISASTER RISK REDUCTION (DRR) AND SAFETY PLANNING — PAGE 11",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Mitigation examples, Community-Based Disaster Risk Reduction (CBDRR), early warning systems, safety planning in institutions and communities, integration of DRR into development planning, and Sendai Framework (2015–2030).",
+    "notes": [
+      "**6. MITIGATION (CONTINUED): Building flood barriers; Planting trees to prevent erosion; Fire safety systems.**",
+      "**7. COMMUNITY-BASED DISASTER RISK REDUCTION (CBDRR): Involves local communities in planning and decision-making; Uses local knowledge and participation; Strengthens ownership and sustainability of DRR programs.**",
+      "**8. EARLY WARNING SYSTEMS AND COMMUNICATION (systems that provide advance alerts about hazards — components): Monitoring and detection; Risk analysis; Communication of warnings; Community response action.**",
+      "**9. SAFETY PLANNING IN INSTITUTIONS AND COMMUNITIES: Emergency response plans; Evacuation routes; Safety drills; Emergency contact systems.**",
+      "**10. INTEGRATION OF DRR INTO DEVELOPMENT PLANNING: Ensuring development projects do not increase risk; Building disaster-resilient infrastructure; Including DRR in national policies and budgets.**",
+      "**11. INTERNATIONAL FRAMEWORKS (SENDAI FRAMEWORK 2015–2030) — KEY PRIORITIES: Understanding disaster risk; Strengthening disaster risk governance; Investing in DRR for resilience; Enhancing preparedness for effective response.**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-12",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 12",
+    "title": "DISASTER PREPAREDNESS AND SAFETY PREPAREDNESS — PAGE 12",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Module 4: Meaning and importance of preparedness, emergency preparedness planning, development of disaster management plans, safety policies and procedures, and emergency drills and simulations.",
+    "notes": [
+      "**MODULE 4: DISASTER PREPAREDNESS AND SAFETY PREPAREDNESS**",
+      "**1. MEANING AND IMPORTANCE OF PREPAREDNESS — MEANING: Actions taken before a disaster occurs to ensure effective response and reduce impact.**",
+      "**1. MEANING AND IMPORTANCE OF PREPAREDNESS — IMPORTANCE: Saves lives; Reduces damage; Improves response speed; Enhances coordination.**",
+      "**2. EMERGENCY PREPAREDNESS PLANNING: Identifying risks; Assigning responsibilities; Developing response procedures; Establishing communication systems.**",
+      "**3. DEVELOPMENT OF DISASTER MANAGEMENT PLANS (a written plan that includes): Emergency contacts; Evacuation procedures; Resource lists; Roles and responsibilities.**",
+      "**4. SAFETY POLICIES AND PROCEDURES: Rules designed to prevent accidents and injuries; Workplace and institutional safety guidelines.**",
+      "**5. EMERGENCY DRILLS AND SIMULATIONS: Practice exercises for real-life disaster situations (Examples: fire drills, evacuation drills).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-13",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 13",
+    "title": "DISASTER PREPAREDNESS AND SAFETY PREPAREDNESS — PAGE 13",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Public awareness and education, resource mobilization and stockpiling, communication systems in emergencies, preparedness in institutions, household and community preparedness, and start of personal safety preparedness.",
+    "notes": [
+      "**6. PUBLIC AWARENESS AND EDUCATION: Community training; Media campaigns; School disaster education programs.**",
+      "**7. RESOURCE MOBILIZATION AND STOCKPILING: Food and water storage; Medical supplies; Emergency equipment.**",
+      "**8. COMMUNICATION SYSTEMS IN EMERGENCIES: Radio systems; Mobile alerts; Emergency hotlines; Community warning networks.**",
+      "**9. PREPAREDNESS IN INSTITUTIONS — SCHOOLS: Evacuation drills, safety education; HOSPITALS: Emergency triage systems, backup power systems; WORKPLACES: Safety protocols, fire prevention systems.**",
+      "**10. HOUSEHOLD AND COMMUNITY PREPAREDNESS: Family emergency plans; Safe meeting points; Emergency kits.**",
+      "**11. PERSONAL SAFETY PREPAREDNESS (continued on Page 14).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-14",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 14",
+    "title": "EMERGENCY RESPONSE AND RELIEF MANAGEMENT — PAGE 14",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining personal safety preparedness, plus Module 5: Principles of emergency response, Incident Command System (ICS), search and rescue, evacuation planning, emergency shelter and camp management, and start of relief coordination and logistics.",
+    "notes": [
+      "**11. PERSONAL SAFETY PREPAREDNESS (CONTINUED): First aid knowledge; Emergency contacts; Awareness of hazards.**",
+      "**MODULE 5: EMERGENCY RESPONSE AND RELIEF MANAGEMENT**",
+      "**1. PRINCIPLES OF EMERGENCY RESPONSE: Speed and timeliness; Coordination; Efficiency; Saving lives first; Accountability.**",
+      "**2. INCIDENT COMMAND SYSTEM (ICS) (a structured system used to manage emergency operations): Command and control; Clear roles and responsibilities; Coordination of resources.**",
+      "**3. SEARCH AND RESCUE OPERATIONS: Locating and extracting victims; Using trained teams and equipment; Prioritizing life-saving actions.**",
+      "**4. EVACUATION PLANNING AND PROCEDURES: Safe movement of people from danger zones; Use of evacuation routes and assembly points.**",
+      "**5. EMERGENCY SHELTER AND CAMP MANAGEMENT: Temporary housing for displaced persons; Provision of food, water, and sanitation; Protection of vulnerable groups.**",
+      "**6. RELIEF COORDINATION AND LOGISTICS (continued on Page 15).**"
+    ]
+  },
+  {
+    "id": "DSM-PAGE-15",
+    "moduleName": "DISASTER AND SAFETY MANAGEMENT",
+    "moduleNumber": "Page 15",
+    "title": "EMERGENCY RESPONSE AND RELIEF MANAGEMENT — PAGE 15",
+    "date": "Covenant Hope College • Student ID: 0160",
+    "summary": "Remaining relief coordination and logistics points, WASH in emergencies, first aid and basic life support, psychosocial support and mental health, and coordination among agencies.",
+    "notes": [
+      "**6. RELIEF COORDINATION AND LOGISTICS (CONTINUED): Distribution of aid supplies; Transportation and storage management; Coordination among agencies.**",
+      "**7. WASH IN EMERGENCIES: Water supply; Sanitation facilities; Hygiene promotion; Critical for preventing disease outbreaks.**",
+      "**8. FIRST AID AND BASIC LIFE SUPPORT: Immediate care before medical help arrives; CPR, wound care, bleeding control.**",
+      "**9. PSYCHOSOCIAL SUPPORT AND MENTAL HEALTH: Emotional and psychological care for victims; Counseling services; Trauma support.**",
+      "**10. COORDINATION AMONG AGENCIES: Government disaster agencies; NGOs and humanitarian organizations; International partners; Community leaders.**"
     ]
   }
 ]
