@@ -7,12 +7,12 @@
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="chc-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="chc-icon.png">
-    <title>Covenant Hope College — HND Public Health Module Notes</title>
+    <title>Covenant Hope College — HND Public Health Notes</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-stone-50 text-stone-900 min-h-screen antialiased">
     <div class="max-w-2xl mx-auto px-4 py-8 space-y-6">
-        <header class="bg-white border border-stone-200 rounded-2xl p-6 space-y-2 shadow-sm">
+        <header class="bg-white border border-stone-200 rounded-2xl p-6 space-y-4 shadow-sm">
             <div class="flex items-start justify-between gap-3">
                 <p class="text-xs font-semibold uppercase tracking-widest text-teal-700">
                     Covenant Hope College • 15 Blama Road, Kenema
@@ -26,24 +26,44 @@
                 </button>
             </div>
             <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-stone-900">
-                Public Health Department — Module Notes
+                Public Health Department — Lecture Notes
             </h1>
             <p class="text-sm text-stone-600">
                 HND Public Health • Student ID: 0160
             </p>
-            <div class="pt-3">
+
+            <!-- Module Name Buttons -->
+            <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-stone-500 mb-2">
+                    Modules
+                </p>
+                <div id="moduleNameButtons" class="flex flex-wrap gap-2"></div>
+            </div>
+
+            <!-- Page Buttons for Selected Module -->
+            <div class="pt-2 border-t border-stone-100">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                    <p id="pagesLabel" class="text-xs font-semibold uppercase tracking-wider text-stone-500">
+                        Pages
+                    </p>
+                    <span id="activeModuleBadge" class="text-xs font-semibold text-teal-700"></span>
+                </div>
+                <div id="pageButtons" class="flex flex-wrap gap-2"></div>
+            </div>
+
+            <div class="pt-1">
                 <input
                     id="searchInput"
                     type="text"
-                    oninput="renderModules()"
-                    placeholder="Search modules, topics, or lecture notes..."
+                    oninput="renderPages()"
+                    placeholder="Search notes, topics, or page numbers..."
                     class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-teal-700 focus:bg-white"
                 >
             </div>
         </header>
 
         <main id="modulesContainer" class="space-y-4">
-            <p class="text-center text-stone-500 text-sm py-8">Loading module notes...</p>
+            <p class="text-center text-stone-500 text-sm py-8">Loading notes...</p>
         </main>
 
         <footer class="text-center text-xs text-stone-400 pt-2">
@@ -52,7 +72,9 @@
     </div>
 
     <script>
-        let allModules = [];
+        let allItems = [];
+        let selectedModuleName = "Reproductive Health";
+        let selectedPageId = "ALL";
         let deferredPrompt = null;
 
         window.addEventListener("beforeinstallprompt", (e) => {
@@ -85,19 +107,166 @@
                 .replace(/'/g, "&#39;");
         }
 
-        function renderModules() {
+        function getModuleNames() {
+            const names = [];
+            allItems.forEach((item) => {
+                const modName = item.moduleName || "General Notes";
+                if (!names.includes(modName)) names.push(modName);
+            });
+            return names;
+        }
+
+        function getItemsForSelectedModule() {
+            if (selectedModuleName === "ALL") return allItems;
+            return allItems.filter((item) => (item.moduleName || "General Notes") === selectedModuleName);
+        }
+
+        function getPageKey(item, index) {
+            return String(item.id || item.moduleNumber || `page-${index + 1}`);
+        }
+
+        function getPageButtonText(item, index) {
+            return item.moduleNumber || `Page ${index + 1}`;
+        }
+
+        function selectModuleName(modName) {
+            selectedModuleName = modName;
+            selectedPageId = "ALL";
+            renderAllControls();
+            renderPages();
+        }
+
+        function selectPage(pageId) {
+            selectedPageId = pageId;
+            renderPageButtons();
+            renderPages();
+            document.getElementById("modulesContainer").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+
+        function renderModuleNameButtons() {
+            const container = document.getElementById("moduleNameButtons");
+            if (!container) return;
+
+            const moduleNames = getModuleNames();
+            if (moduleNames.length > 0 && selectedModuleName !== "ALL" && !moduleNames.includes(selectedModuleName)) {
+                selectedModuleName = moduleNames[0];
+            }
+
+            let html = "";
+            moduleNames.forEach((modName) => {
+                const isActive = selectedModuleName === modName;
+                html += `
+                    <button
+                        type="button"
+                        onclick="selectModuleName('${escapeHtml(modName)}')"
+                        class="text-left text-xs font-bold px-4 py-2.5 rounded-xl border transition ${
+                            isActive
+                                ? "bg-teal-700 text-white border-teal-700 shadow-sm"
+                                : "bg-teal-50/70 text-teal-900 border-teal-200 hover:border-teal-700"
+                        }"
+                    >
+                        ${escapeHtml(modName)}
+                    </button>
+                `;
+            });
+
+            if (moduleNames.length > 1) {
+                const allModActive = selectedModuleName === "ALL";
+                html += `
+                    <button
+                        type="button"
+                        onclick="selectModuleName('ALL')"
+                        class="text-left text-xs font-semibold px-3.5 py-2.5 rounded-xl border transition ${
+                            allModActive
+                                ? "bg-stone-900 text-white border-stone-900"
+                                : "bg-stone-50 text-stone-700 border-stone-300 hover:border-stone-500"
+                        }"
+                    >
+                        All Modules
+                    </button>
+                `;
+            }
+
+            container.innerHTML = html;
+        }
+
+        function renderPageButtons() {
+            const container = document.getElementById("pageButtons");
+            const badge = document.getElementById("activeModuleBadge");
+            const label = document.getElementById("pagesLabel");
+            if (!container) return;
+
+            const moduleItems = getItemsForSelectedModule();
+            if (badge) {
+                badge.textContent = selectedModuleName === "ALL" ? "All Modules" : selectedModuleName;
+            }
+            if (label) {
+                label.textContent = selectedModuleName === "ALL"
+                    ? "All Pages"
+                    : `${selectedModuleName} — Pages`;
+            }
+
+            const allActive = selectedPageId === "ALL";
+            let html = `
+                <button
+                    type="button"
+                    onclick="selectPage('ALL')"
+                    class="text-xs font-semibold px-3 py-2 rounded-xl border transition ${
+                        allActive
+                            ? "bg-teal-700 text-white border-teal-700"
+                            : "bg-stone-50 text-stone-800 border-stone-300 hover:border-teal-700"
+                    }"
+                >
+                    All Pages (${moduleItems.length})
+                </button>
+            `;
+
+            moduleItems.forEach((item, index) => {
+                const key = getPageKey(item, index);
+                const btnText = escapeHtml(getPageButtonText(item, index));
+                const isActive = selectedPageId === key;
+                html += `
+                    <button
+                        type="button"
+                        onclick="selectPage('${escapeHtml(key)}')"
+                        class="text-xs font-semibold px-3 py-2 rounded-xl border transition ${
+                            isActive
+                                ? "bg-teal-700 text-white border-teal-700"
+                                : "bg-stone-50 text-stone-800 border-stone-300 hover:border-teal-700"
+                        }"
+                    >
+                        ${btnText}
+                    </button>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        function renderAllControls() {
+            renderModuleNameButtons();
+            renderPageButtons();
+        }
+
+        function renderPages() {
             const container = document.getElementById("modulesContainer");
             const query = document.getElementById("searchInput").value.trim().toLowerCase();
+            const moduleItems = getItemsForSelectedModule();
 
-            const filtered = allModules.filter((mod) => {
+            const filtered = moduleItems.filter((item, index) => {
+                const key = getPageKey(item, index);
+                if (!query && selectedPageId !== "ALL" && key !== selectedPageId) {
+                    return false;
+                }
                 if (!query) return true;
                 const haystack = [
-                    mod.id,
-                    mod.moduleNumber,
-                    mod.title,
-                    mod.date,
-                    mod.summary,
-                    ...(Array.isArray(mod.notes) ? mod.notes : [mod.notes])
+                    item.id,
+                    item.moduleName,
+                    item.moduleNumber,
+                    item.title,
+                    item.date,
+                    item.summary,
+                    ...(Array.isArray(item.notes) ? item.notes : [item.notes])
                 ].join(" ").toLowerCase();
                 return haystack.includes(query);
             });
@@ -105,36 +274,43 @@
             if (filtered.length === 0) {
                 container.innerHTML = `
                     <div class="bg-white border border-stone-200 rounded-2xl p-6 text-center text-sm text-stone-500">
-                        No matching modules or notes found.
+                        No matching page notes found.
                     </div>
                 `;
                 return;
             }
 
-            container.innerHTML = filtered.map((mod, index) => {
-                const modLabel = escapeHtml(mod.moduleNumber || `Module ${index + 1}`);
-                const title = escapeHtml(mod.title || "Untitled Module");
-                const date = mod.date ? `<span class="text-xs text-stone-500">${escapeHtml(mod.date)}</span>` : "";
-                const summary = mod.summary
-                    ? `<p class="text-sm text-stone-600 leading-relaxed">${escapeHtml(mod.summary)}</p>`
+            container.innerHTML = filtered.map((item, index) => {
+                const key = getPageKey(item, index);
+                const pageBadge = escapeHtml(getPageButtonText(item, index));
+                const modTag = item.moduleName
+                    ? `<span class="text-xs font-semibold text-teal-800">${escapeHtml(item.moduleName)}</span>`
+                    : "";
+                const title = escapeHtml(item.title || "Untitled Page");
+                const date = item.date ? `<span class="text-xs text-stone-500">${escapeHtml(item.date)}</span>` : "";
+                const summary = item.summary
+                    ? `<p class="text-sm text-stone-600 leading-relaxed">${escapeHtml(item.summary)}</p>`
                     : "";
 
-                const notesList = Array.isArray(mod.notes)
-                    ? mod.notes
-                    : (mod.notes ? [String(mod.notes)] : []);
+                const notesList = Array.isArray(item.notes)
+                    ? item.notes
+                    : (item.notes ? [String(item.notes)] : []);
 
                 const notesHtml = notesList.length > 0
                     ? `<ul class="space-y-2.5 pt-3 border-t border-stone-100 list-disc pl-5 text-sm text-stone-800 leading-relaxed">
-                        ${notesList.map(item => `<li>${escapeHtml(item)}</li>`).join("")}
+                        ${notesList.map(note => `<li>${escapeHtml(note)}</li>`).join("")}
                        </ul>`
                     : "";
 
                 return `
-                    <article class="bg-white border border-stone-200 rounded-2xl p-5 sm:p-6 space-y-3 shadow-sm">
-                        <div class="flex items-center justify-between gap-2">
-                            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-teal-50 text-teal-800">
-                                ${modLabel}
-                            </span>
+                    <article id="${escapeHtml(key)}" class="bg-white border border-stone-200 rounded-2xl p-5 sm:p-6 space-y-3 shadow-sm">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-teal-50 text-teal-800">
+                                    ${pageBadge}
+                                </span>
+                                ${modTag}
+                            </div>
                             ${date}
                         </div>
                         <h2 class="text-lg sm:text-xl font-bold text-stone-900">${title}</h2>
@@ -145,13 +321,14 @@
             }).join("");
         }
 
-        async function loadModules() {
+        async function loadNotes() {
             try {
                 const res = await fetch(`modules.json?v=${Date.now()}`, { cache: "no-store" });
                 if (!res.ok) throw new Error(`HTTP ${res.status}`);
                 const data = await res.json();
-                allModules = Array.isArray(data) ? data : [];
-                renderModules();
+                allItems = Array.isArray(data) ? data : [];
+                renderAllControls();
+                renderPages();
             } catch (err) {
                 document.getElementById("modulesContainer").innerHTML = `
                     <div class="bg-white border border-rose-200 rounded-2xl p-4 text-center text-sm text-rose-700">
@@ -161,7 +338,7 @@
             }
         }
 
-        loadModules();
+        loadNotes();
     </script>
 </body>
 </html>
