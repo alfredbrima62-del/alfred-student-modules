@@ -85,6 +85,7 @@
         let selectedModuleName = "Reproductive Health";
         let selectedPageId = "ALL";
         let deferredPrompt = null;
+        const OFFLINE_NOTES_KEY = "chc_saved_modules_v1";
 
         const voiceReader = {
             queue: [],
@@ -266,6 +267,20 @@
             window.addEventListener("load", () => {
                 navigator.serviceWorker.register("/sw.js").catch(() => {});
             });
+        }
+
+        function showOfflineBanner(isOffline) {
+            let banner = document.getElementById("offlineStatusBanner");
+            if (!banner) {
+                const header = document.querySelector("header");
+                if (!header) return;
+                banner = document.createElement("div");
+                banner.id = "offlineStatusBanner";
+                banner.className = "hidden text-xs font-medium px-3 py-2 rounded-xl bg-amber-50 text-amber-900 border border-amber-200";
+                banner.textContent = "Offline Mode — Showing saved notes on this device.";
+                header.appendChild(banner);
+            }
+            banner.classList.toggle("hidden", !isOffline);
         }
 
         function escapeHtml(value) {
@@ -554,18 +569,42 @@
 
         async function loadNotes() {
             try {
-                const res = await fetch(`modules.json?v=${Date.now()}`, { cache: "no-store" });
+                const res = await fetch("modules.json", { cache: "no-cache" });
                 if (!res.ok) throw new Error(`HTTP ${res.status}`);
                 const data = await res.json();
                 allItems = Array.isArray(data) ? data : [];
+
+                try {
+                    localStorage.setItem(OFFLINE_NOTES_KEY, JSON.stringify(allItems));
+                } catch (_) {}
+
+                showOfflineBanner(!navigator.onLine);
                 renderAllControls();
                 renderPages();
             } catch (err) {
-                document.getElementById("modulesContainer").innerHTML = `
-                    <div class="bg-white border border-rose-200 rounded-2xl p-4 text-center text-sm text-rose-700">
-                        Could not load modules.json (${escapeHtml(err.message)}).
-                    </div>
-                `;
+                let restored = false;
+                try {
+                    const cachedRaw = localStorage.getItem(OFFLINE_NOTES_KEY);
+                    if (cachedRaw) {
+                        const parsed = JSON.parse(cachedRaw);
+                        if (Array.isArray(parsed) && parsed.length > 0) {
+                            allItems = parsed;
+                            restored = true;
+                        }
+                    }
+                } catch (_) {}
+
+                if (restored) {
+                    showOfflineBanner(true);
+                    renderAllControls();
+                    renderPages();
+                } else {
+                    document.getElementById("modulesContainer").innerHTML = `
+                        <div class="bg-white border border-rose-200 rounded-2xl p-4 text-center text-sm text-rose-700">
+                            Could not load modules.json (${escapeHtml(err.message)}). Connect to the internet once to save notes for offline use.
+                        </div>
+                    `;
+                }
             }
         }
 
