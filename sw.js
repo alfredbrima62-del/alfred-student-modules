@@ -1,5 +1,5 @@
-const CACHE_NAME = "chc-ph-modules-v4";
-const ASSETS = ["/", "/index.html", "/modules.json", "/manifest.json", "/chc-icon.png"];
+const CACHE_NAME = "chc-ph-modules-v5";
+const ASSETS = ["/", "/index.html", "/modules.json", "/manifest.json", "/chc-icon.png", "/student-id.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
