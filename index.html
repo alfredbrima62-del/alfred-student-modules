@@ -74,6 +74,107 @@
             <p class="text-center text-stone-500 text-sm py-8">Loading notes...</p>
         </main>
 
+        <!-- Module Study Assistant: Question Answerer & Question Drawer -->
+        <section id="studyAssistantSection" class="bg-white border border-stone-200 rounded-2xl p-5 sm:p-6 space-y-5 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3">
+                <div>
+                    <h2 class="text-lg font-bold text-stone-900">Module Study Assistant</h2>
+                    <p class="text-xs text-stone-600">Ask questions from your modules or draw practice questions anytime.</p>
+                </div>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-teal-50 text-teal-800">
+                    Q&amp;A + Question Drawer
+                </span>
+            </div>
+
+            <!-- Answer Questions Across Modules -->
+            <div class="space-y-2.5">
+                <label for="qaInput" class="block text-xs font-semibold uppercase tracking-wider text-stone-600">
+                    Ask a Question About Any Module
+                </label>
+                <div class="flex flex-col sm:flex-row gap-2">
+                    <input
+                        id="qaInput"
+                        type="text"
+                        placeholder="Type a topic or question from your lecture notes..."
+                        onkeydown="if (event.key === 'Enter') answerModuleQuestion()"
+                        class="flex-1 bg-stone-50 border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm text-stone-900 placeholder:text-stone-400 focus:outline-none focus:border-teal-700 focus:bg-white"
+                    >
+                    <button
+                        type="button"
+                        onclick="answerModuleQuestion()"
+                        class="text-xs font-semibold px-4 py-2.5 rounded-xl bg-teal-700 text-white hover:bg-teal-800 transition shrink-0"
+                    >
+                        Answer Question
+                    </button>
+                </div>
+                <div id="qaResult" class="hidden bg-stone-50 border border-stone-200 rounded-xl p-4 text-sm text-stone-800 space-y-2"></div>
+            </div>
+
+            <!-- Draw Practice Questions -->
+            <div class="pt-4 border-t border-stone-100 space-y-3">
+                <p class="text-xs font-semibold uppercase tracking-wider text-stone-600">
+                    Draw Practice Questions
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <div>
+                        <label for="quizModuleSelect" class="block text-xs text-stone-600 mb-1">Modules</label>
+                        <select
+                            id="quizModuleSelect"
+                            class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800 focus:outline-none focus:border-teal-700"
+                        >
+                            <option value="CURRENT">Current Module</option>
+                            <option value="ALL" selected>All Modules</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="quizTypeSelect" class="block text-xs text-stone-600 mb-1">Question Type</label>
+                        <select
+                            id="quizTypeSelect"
+                            class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800 focus:outline-none focus:border-teal-700"
+                        >
+                            <option value="short">Short Answer</option>
+                            <option value="tf">True / False</option>
+                            <option value="mcq">Multiple Choice</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="quizCountSelect" class="block text-xs text-stone-600 mb-1">How Many</label>
+                        <select
+                            id="quizCountSelect"
+                            class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800 focus:outline-none focus:border-teal-700"
+                        >
+                            <option value="5" selected>5 Questions</option>
+                            <option value="8">8 Questions</option>
+                            <option value="10">10 Questions</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <button
+                        type="button"
+                        onclick="generatePracticeQuestions()"
+                        class="text-xs font-semibold px-4 py-2 rounded-xl bg-teal-700 text-white hover:bg-teal-800 transition"
+                    >
+                        Draw Questions
+                    </button>
+                    <button
+                        id="toggleAnswersBtn"
+                        type="button"
+                        onclick="togglePracticeAnswers()"
+                        class="hidden text-xs font-semibold px-3.5 py-2 rounded-xl bg-amber-100 text-amber-900 border border-amber-300 hover:bg-amber-200 transition"
+                    >
+                        Show Answers
+                    </button>
+                </div>
+
+                <div id="generatedQuestionsBox" class="space-y-3 pt-1"></div>
+            </div>
+        </section>
+
         <footer class="text-center text-xs text-stone-400 pt-2">
             Covenant Hope College • 15 Blama Road, Kenema • Student ID: 0160
         </footer>
@@ -85,6 +186,7 @@
         let selectedModuleName = "Reproductive Health";
         let selectedPageId = "ALL";
         let deferredPrompt = null;
+        let practiceAnswersVisible = false;
         const OFFLINE_NOTES_KEY = "chc_saved_modules_v1";
 
         const voiceReader = {
@@ -565,6 +667,174 @@
                     </article>
                 `;
             }).join("");
+        }
+
+        function getNotesPoolForAssistant(scope = "ALL") {
+            const sourceItems = scope === "CURRENT" ? getItemsForSelectedModule() : allItems;
+            const entries = [];
+            sourceItems.forEach((item, idx) => {
+                const modName = item.moduleName || "General Notes";
+                const pageLabel = getPageButtonText(item, idx);
+                const title = item.title || "Untitled Page";
+                const notesList = Array.isArray(item.notes)
+                    ? item.notes
+                    : (item.notes ? [String(item.notes)] : []);
+                notesList.forEach((rawLine) => {
+                    const cleanLine = String(rawLine ?? "").replace(/\*\*/g, "").trim();
+                    if (cleanLine.length >= 12) {
+                        entries.push({
+                            moduleName: modName,
+                            pageLabel,
+                            title,
+                            text: cleanLine
+                        });
+                    }
+                });
+            });
+            return entries;
+        }
+
+        function answerModuleQuestion() {
+            const inputEl = document.getElementById("qaInput");
+            const resultEl = document.getElementById("qaResult");
+            if (!inputEl || !resultEl) return;
+
+            const query = inputEl.value.trim().toLowerCase();
+            if (!query) {
+                resultEl.classList.remove("hidden");
+                resultEl.innerHTML = `<p class="text-stone-600">Type a question or topic from your modules first.</p>`;
+                return;
+            }
+
+            const stopWords = new Set(["what", "is", "are", "the", "of", "in", "to", "a", "an", "for", "on", "and", "or", "how", "why", "explain", "define", "list", "give"]);
+            const keywords = query
+                .replace(/[^a-z0-9\s]/g, " ")
+                .split(/\s+/)
+                .filter((w) => w.length > 2 && !stopWords.has(w));
+
+            const pool = getNotesPoolForAssistant("ALL");
+            const scored = pool
+                .map((entry) => {
+                    const hay = `${entry.moduleName} ${entry.title} ${entry.text}`.toLowerCase();
+                    let score = hay.includes(query) ? 5 : 0;
+                    keywords.forEach((kw) => {
+                        if (hay.includes(kw)) score += 1;
+                    });
+                    return { entry, score };
+                })
+                .filter((item) => item.score > 0)
+                .sort((a, b) => b.score - a.score)
+                .slice(0, 4);
+
+            resultEl.classList.remove("hidden");
+            if (scored.length === 0) {
+                resultEl.innerHTML = `<p class="text-stone-600">No matching point found in your notes for "<strong>${escapeHtml(inputEl.value.trim())}</strong>". Try another keyword from your modules.</p>`;
+                return;
+            }
+
+            resultEl.innerHTML = `
+                <p class="text-xs font-bold uppercase tracking-wider text-teal-800">Answer From Your Modules</p>
+                <ul class="space-y-2 list-disc pl-5">
+                    ${scored.map(({ entry }) => `
+                        <li>
+                            <span>${escapeHtml(entry.text)}</span>
+                            <span class="block text-xs text-stone-500 mt-0.5">${escapeHtml(entry.moduleName)} • ${escapeHtml(entry.pageLabel)} (${escapeHtml(entry.title)})</span>
+                        </li>
+                    `).join("")}
+                </ul>
+            `;
+        }
+
+        function splitFactAndExplanation(line) {
+            const parts = line.split(/[:—–-]\s+(.+)/);
+            if (parts.length >= 2 && parts[0].length >= 3 && parts[0].length <= 65 && parts[1].length >= 8) {
+                return { term: parts[0].trim(), detail: parts[1].trim() };
+            }
+            return { term: null, detail: line };
+        }
+
+        function generatePracticeQuestions() {
+            const box = document.getElementById("generatedQuestionsBox");
+            const toggleBtn = document.getElementById("toggleAnswersBtn");
+            if (!box) return;
+
+            const scope = document.getElementById("quizModuleSelect")?.value || "ALL";
+            const qType = document.getElementById("quizTypeSelect")?.value || "short";
+            const count = parseInt(document.getElementById("quizCountSelect")?.value || "5", 10);
+
+            const pool = getNotesPoolForAssistant(scope);
+            if (pool.length === 0) {
+                box.innerHTML = `<p class="text-xs text-rose-700">No notes loaded yet to draw questions from.</p>`;
+                return;
+            }
+
+            const shuffled = [...pool].sort(() => Math.random() - 0.5);
+            const selected = shuffled.slice(0, Math.min(count, shuffled.length));
+            practiceAnswersVisible = false;
+            if (toggleBtn) {
+                toggleBtn.classList.remove("hidden");
+                toggleBtn.textContent = "Show Answers";
+            }
+
+            box.innerHTML = selected.map((item, i) => {
+                const { term } = splitFactAndExplanation(item.text);
+                let promptText = "";
+                let answerText = item.text;
+                let choicesHtml = "";
+
+                if (qType === "tf") {
+                    const makeFalse = i % 2 === 1 && pool.length > 1;
+                    const other = pool[(i + 1) % pool.length];
+                    const statement = makeFalse ? other.text : item.text;
+                    promptText = `True or False: ${statement}`;
+                    answerText = makeFalse
+                        ? `False — Actual note (${item.moduleName}, ${item.pageLabel}): ${item.text}`
+                        : `True (${item.moduleName}, ${item.pageLabel}).`;
+                } else if (qType === "mcq") {
+                    const distractors = pool
+                        .filter((p) => p.text !== item.text)
+                        .sort(() => Math.random() - 0.5)
+                        .slice(0, 3)
+                        .map((p) => p.text);
+                    const options = [item.text, ...distractors].sort(() => Math.random() - 0.5);
+                    promptText = term
+                        ? `Which statement best describes "${term}" (${item.moduleName})?`
+                        : `Which point belongs to ${item.moduleName} (${item.pageLabel}: ${item.title})?`;
+                    answerText = `Correct answer: ${item.text}`;
+                    choicesHtml = `
+                        <ul class="mt-2 space-y-1 text-xs text-stone-700 list-[upper-alpha] pl-5">
+                            ${options.map((opt) => `<li>${escapeHtml(opt)}</li>`).join("")}
+                        </ul>
+                    `;
+                } else {
+                    promptText = term
+                        ? `Explain or state key points on "${term}" (${item.moduleName} • ${item.pageLabel}).`
+                        : `Summarize this key point from ${item.moduleName} (${item.pageLabel} — ${item.title}).`;
+                    answerText = `Answer from notes: ${item.text}`;
+                }
+
+                return `
+                    <div class="bg-stone-50 border border-stone-200 rounded-xl p-3.5 space-y-1.5">
+                        <p class="text-xs font-semibold text-teal-800">${escapeHtml(item.moduleName)} • ${escapeHtml(item.pageLabel)}</p>
+                        <p class="text-sm font-semibold text-stone-900">Q${i + 1}. ${escapeHtml(promptText)}</p>
+                        ${choicesHtml}
+                        <p data-practice-answer class="hidden text-xs font-medium text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg p-2 mt-2">
+                            ${escapeHtml(answerText)}
+                        </p>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function togglePracticeAnswers() {
+            const btn = document.getElementById("toggleAnswersBtn");
+            practiceAnswersVisible = !practiceAnswersVisible;
+            document.querySelectorAll("[data-practice-answer]").forEach((el) => {
+                el.classList.toggle("hidden", !practiceAnswersVisible);
+            });
+            if (btn) {
+                btn.textContent = practiceAnswersVisible ? "Hide Answers" : "Show Answers";
+            }
         }
 
         async function loadNotes() {
