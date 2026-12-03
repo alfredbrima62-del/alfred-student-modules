@@ -9,6 +9,7 @@
     <link rel="apple-touch-icon" href="chc-icon.png">
     <title>Covenant Hope College — HND Public Health Notes</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
     <style>
         .speaking-note {
             background-color: #fef3c7;
@@ -40,13 +41,13 @@
                         Public Health Department — Lecture Notes
                     </h1>
                     <p class="text-sm text-stone-600">
-                        HND Public Health • Student ID: 0160
+                        HND Public Health • Student ID: 01-60
                     </p>
                 </div>
 
-                <!-- Scannable Student ID Card -->
-                <div class="w-full md:w-64 max-w-sm bg-stone-50 border border-stone-200 rounded-xl p-2 shadow-sm transition hover:shadow-md shrink-0">
-                    <p class="text-[9px] font-black tracking-widest text-stone-400 uppercase mb-1.5 text-center">
+                <!-- Scannable Student ID Card & Live QR Verification -->
+                <div class="w-full md:w-72 max-w-sm bg-stone-50 border border-stone-200 rounded-xl p-3 shadow-sm transition hover:shadow-md shrink-0 space-y-3">
+                    <p class="text-[9px] font-black tracking-widest text-stone-400 uppercase text-center">
                         Student Identity Verification
                     </p>
                     <img
@@ -55,6 +56,26 @@
                         class="w-full h-auto rounded-lg"
                         loading="lazy"
                     >
+                    <div class="bg-white border border-stone-200 rounded-lg p-2.5 space-y-2">
+                        <div class="flex items-center gap-3">
+                            <div id="studentQrBox" class="bg-white p-1 rounded border border-stone-200 shrink-0"></div>
+                            <div class="space-y-1">
+                                <p class="text-[11px] font-bold text-stone-900 leading-tight">
+                                    Scan QR to View Full ID Details
+                                </p>
+                                <p class="text-[10px] text-stone-500 leading-snug">
+                                    Opens verified student record for Alfred Brima (01-60).
+                                </p>
+                            </div>
+                        </div>
+                        <button
+                            type="button"
+                            onclick="openStudentProfileModal()"
+                            class="w-full text-[11px] font-semibold py-1.5 px-2.5 rounded-lg bg-teal-700 text-white hover:bg-teal-800 transition"
+                        >
+                            Open Verified ID Details
+                        </button>
+                    </div>
                 </div>
             </div>
 
@@ -194,8 +215,71 @@
         </section>
 
         <footer class="text-center text-xs text-stone-400 pt-2">
-            Covenant Hope College • 15 Blama Road, Kenema • Student ID: 0160
+            Covenant Hope College • 15 Blama Road, Kenema • Student ID: 01-60
         </footer>
+    </div>
+
+    <!-- Verified Student Profile Modal (Opens when QR code is scanned) -->
+    <div id="studentVerifyModal" class="hidden fixed inset-0 z-50 bg-stone-900/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="w-full max-w-md bg-white border border-stone-200 rounded-2xl p-6 space-y-4 shadow-xl">
+            <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                    <h2 class="text-base font-bold text-stone-900">Verified Student Record</h2>
+                </div>
+                <button
+                    type="button"
+                    onclick="closeStudentProfileModal()"
+                    class="text-xs font-bold px-2.5 py-1 rounded-lg bg-stone-100 text-stone-700 hover:bg-stone-200"
+                >
+                    ✕
+                </button>
+            </div>
+
+            <div class="bg-teal-50/70 border border-teal-200 rounded-xl p-3.5 flex items-center justify-between">
+                <div>
+                    <p class="text-[10px] font-bold uppercase tracking-wider text-teal-800">Institution</p>
+                    <p class="text-sm font-bold text-stone-900">Covenant Hope College</p>
+                    <p class="text-xs text-stone-600">15 Blama Road, Kenema</p>
+                </div>
+                <span class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-emerald-600 text-white">
+                    ACTIVE
+                </span>
+            </div>
+
+            <dl class="divide-y divide-stone-100 text-sm">
+                <div class="py-2 flex justify-between gap-4">
+                    <dt class="text-stone-500 font-medium">Full Name</dt>
+                    <dd class="font-bold text-stone-900 text-right">Alfred Brima</dd>
+                </div>
+                <div class="py-2 flex justify-between gap-4">
+                    <dt class="text-stone-500 font-medium">Student ID No.</dt>
+                    <dd class="font-bold text-teal-800 text-right">01-60</dd>
+                </div>
+                <div class="py-2 flex justify-between gap-4">
+                    <dt class="text-stone-500 font-medium">Department</dt>
+                    <dd class="font-semibold text-stone-900 text-right">Public Health (HND)</dd>
+                </div>
+                <div class="py-2 flex justify-between gap-4">
+                    <dt class="text-stone-500 font-medium">Address</dt>
+                    <dd class="font-semibold text-stone-900 text-right">No. 1 Black Street, Kenema</dd>
+                </div>
+                <div class="py-2 flex justify-between gap-4">
+                    <dt class="text-stone-500 font-medium">Phone No.</dt>
+                    <dd class="font-semibold text-stone-900 text-right">
+                        <a href="tel:+23276655025" class="text-teal-700 underline">+232 76 655025</a>
+                    </dd>
+                </div>
+            </dl>
+
+            <button
+                type="button"
+                onclick="closeStudentProfileModal()"
+                class="w-full text-xs font-semibold py-2.5 rounded-xl bg-teal-700 text-white hover:bg-teal-800 transition"
+            >
+                Close &amp; Open Lecture Notes
+            </button>
+        </div>
     </div>
 
     <script>
@@ -206,6 +290,42 @@
         let deferredPrompt = null;
         let practiceAnswersVisible = false;
         const OFFLINE_NOTES_KEY = "chc_saved_modules_v1";
+        const VERIFY_URL = "https://alfred-student-modules.netlify.app/?verify=01-60";
+
+        function openStudentProfileModal() {
+            const modal = document.getElementById("studentVerifyModal");
+            if (modal) modal.classList.remove("hidden");
+        }
+
+        function closeStudentProfileModal() {
+            const modal = document.getElementById("studentVerifyModal");
+            if (modal) modal.classList.add("hidden");
+            const url = new URL(window.location.href);
+            if (url.searchParams.has("verify")) {
+                url.searchParams.delete("verify");
+                window.history.replaceState({}, "", url.pathname + url.search);
+            }
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            const qrContainer = document.getElementById("studentQrBox");
+            if (qrContainer && typeof QRCode !== "undefined") {
+                qrContainer.innerHTML = "";
+                new QRCode(qrContainer, {
+                    text: VERIFY_URL,
+                    width: 68,
+                    height: 68,
+                    colorDark: "#0f172a",
+                    colorLight: "#ffffff",
+                    correctLevel: QRCode.CorrectLevel.M
+                });
+            }
+
+            const params = new URLSearchParams(window.location.search);
+            if (params.get("verify") === "01-60") {
+                openStudentProfileModal();
+            }
+        });
 
         const voiceReader = {
             queue: [],
